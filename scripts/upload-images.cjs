@@ -1,14 +1,12 @@
 // Uploads article images, transcripts and thumbnails to S3.
 // Usage: npm run upload-images [-- --dryrun]
-// Set STAGING_DIR to upload articles from somewhere other than the default staging folder.
 const fs = require("fs");
-const os = require("os");
 const path = require("path");
 const { spawnSync } = require("child_process");
 
 const root = path.join(__dirname, "..");
 const BUCKET = "s3://champions-rest.com";
-const stagingDir = process.env.STAGING_DIR || path.join(os.homedir(), "projects", "claude-ancestry", "staging", "images", "articles");
+const articlesDir = path.join(root, "public", "images", "articles");
 const thumbsDir = path.join(root, "public", "images", "thumbs");
 const dryRun = process.argv.includes("--dryrun");
 
@@ -63,12 +61,8 @@ const sync = (from, to, label, extra = []) => {
   return run("aws", ["s3", "sync", from + path.sep, to, ...extra, ...(dryRun ? ["--dryrun"] : [])]);
 };
 
-// Re-cut clippings (image-NNNc.jpg) are made in public/images/articles, not in the staging folder,
-// so they are synced from there. Only the c-files are sent; the rest of that folder is already in staging.
-const cropsDir = path.join(root, "public", "images", "articles");
 const ok =
-  sync(stagingDir, `${BUCKET}/images/articles/`, "article images and transcripts") &&
-  sync(cropsDir, `${BUCKET}/images/articles/`, "re-cut clippings", ["--exclude", "*", "--include", "image-*c.jpg"]) &&
+  sync(articlesDir, `${BUCKET}/images/articles/`, "article images and transcripts", ["--exclude", ".DS_Store"]) &&
   sync(thumbsDir, `${BUCKET}/images/thumbs/`, "thumbnails");
 
 if (!ok) fail(["An upload failed. Check the error above, then run this again; files already uploaded are skipped."]);

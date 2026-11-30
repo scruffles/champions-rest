@@ -19,6 +19,16 @@ When committing and pushing changes, always update `CHANGELOG.md`:
 
 The search index (`public/search-index.json`) is built at build time by `scripts/build-search-index.cjs`. It indexes all articles with full OCR text from `data/new_articles.json`. If articles are added or text changes, rebuild the index with `npm run build-search`.
 
+## Where Files Live
+
+Everything belongs in one of three places. Keep it that way; don't leave keepers in `~/Downloads` or in scratch folders.
+
+1. **Source, in git:** code, `data/`, `review/` records and indexes, `.claude/`.
+2. **Site images, not in git:** `public/images/` holds only what the site shows, as real files (no links to other folders); `npm run upload-images` syncs it to S3. When the site stops using an image, move it to `unpublished/`.
+3. **Unpublished, not in git:** `unpublished/` holds everything else worth keeping: original downloads, hand transcripts, hand crops, removed articles, pictures not yet used, research scans. `unpublished/README.md` lists what is where.
+
+`review/work/` is scratch: the review, clipping, facts and map scripts write their working files there, and all of it can be rebuilt (`npm run review -- prep <id>`, `scripts/facts-tools.cjs prep`). When a task is done, move anything worth keeping into `unpublished/` and empty the rest.
+
 ## Static Files
 
 Article images, OCR text files and thumbnails are hosted on S3. Upload everything with `npm run upload-images` (checks AWS sign-in, builds missing thumbnails, syncs articles and thumbnails). CloudFront sits in front; deploys set `index.html` to `no-cache` so new builds appear immediately.
@@ -45,7 +55,7 @@ Every article was reviewed (crop, OCR, title, summary, importance, tags, facts) 
 
 Commands (`npm run review -- …`): `status`, `prep <ids>`, `validate [ids]`, `set <status> <ids>`, `issues`, `init` (re-sync with the database, keeps statuses).
 
-Hand transcripts are in `review/work/<id>/transcript.txt` (gitignored). Agents stop when the usage limit is hit; resume them with SendMessage rather than restarting.
+Hand transcripts are in `unpublished/articles/<id>/transcript.txt` (gitignored). Agents stop when the usage limit is hit; resume them with SendMessage rather than restarting.
 
 ## Facts Index
 
@@ -65,9 +75,9 @@ Clippings are cut from the full page with the `crop-clipping` skill (`.claude/sk
 
 ## Working in this environment
 
-- **Browser downloads:** newspapers.com pages are downloaded through Claude in Chrome, using the user's logged-in session. Each download needs explicit user approval first, with the filename shown. The "Print or Download" panel has "Entire Page" (JPG). Downloads land in `~/Downloads`; move them into `review/work/<id>/` (gitignored) right away.
+- **Browser downloads:** newspapers.com pages are downloaded through Claude in Chrome, using the user's logged-in session. Each download needs explicit user approval first, with the filename shown. The "Print or Download" panel has "Entire Page" (JPG). Downloads land in `~/Downloads`; move them into `unpublished/articles/<id>/` (gitignored) right away.
 - **Finding a page:** search `https://www.newspapers.com/search/results/?keyword=%22Tom+Allen%22&p_newspaper_title=<title>&date-start=YYYY-MM-DD&date-end=YYYY-MM-DD&region=us-mo` (drop the title filter for smaller papers). Open the result with `find` plus a click on its ref. Use the page's own "Find text on this page" box to locate matches.
 - **Cropping:** crop from the full-resolution page with `sharp` (`extract`). Check each crop by reading it back before saving, and extend it until the item's last line (usually the start of the next item is the stopping point).
-- **Commits and pushes:** the user has to ask for each push. A push to `main` deploys the site. Stage specific paths only; never commit `open_api_key.sh`, `eng.traineddata`, `new-articles/` or `.output.txt`.
+- **Commits and pushes:** the user has to ask for each push. A push to `main` deploys the site. Stage specific paths only; never commit `open_api_key.sh`, `eng.traineddata`, `unpublished/` or `.output.txt` (all gitignored).
 - **Editing published data:** don't change `data/database.js` or `data/facts.js` as part of review work. The review records are proposals until the user approves a merge.
 - **Subagents:** use them for read-only work (checking, cropping, writing review records). Downloads from newspapers.com stay in the main session so each one can get its own approval.

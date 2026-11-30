@@ -40,3 +40,9 @@ env.sh
 /dist
 # article review scratch inputs (rebuilt by npm run review -- prep)
 /review/work
+# files kept locally but never published or committed (see unpublished/README.md)
+/unpublished
+# local-only files
+/open_api_key.sh
+/eng.traineddata
+/.output.txt

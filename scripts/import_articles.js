@@ -3,7 +3,7 @@
  * 
  * This script automates the process of importing new articles into the database.
  * It performs the following steps:
- * 1. Reads metadata from 'new-articles/articles.json'.
+ * 1. Reads metadata from 'unpublished/new-articles/articles.json'.
  * 2. Determines the next available ID by checking 'data/database.js'.
  * 3. Copies and renames article images to the 'public/images/articles/' directory.
  * 4. Runs OCR (Optical Character Recognition) on the cropped/edited images to extract text.
@@ -12,7 +12,7 @@
  * 7. Appends the new article data to 'data/database.js'.
  * 
  * Usage:
- * 1. Place new images and articles.json in the 'new-articles/' directory.
+ * 1. Place new images and articles.json in the 'unpublished/new-articles/' directory.
  * 2. Ensure OPENAI_API_KEY is set in your environment.
  * 3. Run: node scripts/import_articles.js
  */
@@ -22,7 +22,7 @@ import path from "path";
 import { createWorker } from "tesseract.js";
 
 const databasePath = path.resolve("data/database.js");
-const newArticlesDir = path.resolve("new-articles");
+const newArticlesDir = path.resolve("unpublished/new-articles");
 const newArticlesJsonPath = path.join(newArticlesDir, "articles.json");
 const publicImagesDir = path.resolve("public/images/articles");
 

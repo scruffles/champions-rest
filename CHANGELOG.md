@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-30
+
+### Changed
+- Files: everything now sits in three places: source in git, site images in `public/images/` (real files, no longer links into `~/projects/claude-ancestry`), and everything else worth keeping in a new gitignored `unpublished/` folder (see its `README.md`); `review/work/` is scratch again
+- `npm run upload-images` syncs `public/images/articles/` instead of the old staging folder
+- `scripts/import_articles.js` reads new articles from `unpublished/new-articles/`
+
+### Fixed
+- Full-page links for 9 articles (062, 088, 091, 149, 206, 213, 218, 240, 250) pointed at files that didn't exist; they now point at the page on file
+
 ## 2026-11-18
 
 ### Added
@@ -196,7 +206,14 @@
 - **Media:** photographs and drawings of Tom Allen with captions and links to their articles, or merge the missing ones into the existing media page
 
 ### Articles & Scans
-- Add newly found articles (review them, then extract and index their facts as described in `.claude/CLAUDE.md`)
+- **Go through `unpublished/`** (its `README.md` lists what is where) and decide for each item: put it on the site, keep it archived, or delete it. Known items:
+  - 59 newspaper pages and PDFs from the old NAS "not uploaded" folder (Post-Dispatch 1903–1971 and others, `unpublished/media/incoming/unsorted/not uploaded/`). None are on the site; 12 have a date matching an existing article. Check each for a Tom Allen item and add the new ones as articles
+  - 9 hand crops and 5 cut clippings in `unpublished/articles/<id>/` differ from the clipping the site shows; check whether any is better
+  - 12 full pages downloaded from newspapers.com (`unpublished/articles/<id>/page-full.jpg`) for articles that already have a full page; check whether any is a better scan
+  - 72 newspapers.com pages from the October search that never became articles (`unpublished/newspaper-pages/`, indexed in `unpublished/claude-ancestry/newspaper-pages-index.csv`); check the weaker hits for missed Tom Allen items
+  - The enhanced portrait `unpublished/extras/image-255-remini-enhanced.pxd`, for the Media page or the picture archive
+- Add newly found articles (review them, then extract and index their facts as described in `.claude/CLAUDE.md`). New pages go in `unpublished/new-articles/` for `scripts/import_articles.js`
+- 25 articles link to a full page that isn't on file anywhere (not on this Mac, the NAS copy or S3): 023, 026, 031, 064, 083, 089, 101, 108, 110, 116, 120, 121, 122, 126, 139, 144, 166, 193, 207, 222, 231, 244, 245, 248, 254. Download them from newspapers.com or clear the link; another 15 never had one
 - Download better scans for the pages in `review/MISSING-PAGES.md` where it would help, most of all 974 ("Tom Allen Badly Beaten"), 931 and 769
 - Go through every full-page scan for photographs and drawings of Tom Allen (portraits, sketches), noting the page, article id and caption, for the Media page
 - **Picture archive:** gather every picture we have (portraits, sketches, photographs, period maps, scans) into one archive, clean up what we can (crop, straighten, remove stains and noise, keeping the original next to each cleaned copy), and record the source of each one (paper or collection, date, page, URL, article id, rights); the Media page draws from it
@@ -211,14 +228,14 @@
 
 ## Status
 
-As of 2026-11-15. Update these numbers whenever articles, crops, pages or transcripts change.
+As of 2026-11-30. Update these numbers whenever articles, crops, pages or transcripts change.
 
 | | Count | Notes |
 |---|---|---|
 | Published articles | 957 | All unique: duplicates and reprints are merged or removed |
 | With text | 957 | 686 good (72%; a hand transcript or clean OCR), 271 rough OCR (28%): readable but with garbled words |
 | With a clipping | 956 | 074's crop is the same file as its full page; 769's clip is cut short by a tear; 222 show the whole column, not just the Allen item (accepted) |
-| With the full page | 902 (94%) | 55 have no full-page image on file, mostly early articles (ids under 270) |
+| With the full page | 917 (96%) | 40 have none on file, all early articles (ids under 260): 25 link to a missing page, 15 never had one |
 | Reviewed and merged | 957 | Titles, summaries, focus and tags from `review/records/` |
 | Missing or damaged pages | 20 | Listed in `review/MISSING-PAGES.md` |
 | Indexed for facts | 957 | 3,571 claims grouped into 1,027 facts, 64 bouts and 225 quotes (`review/facts-index/`); 3 facts split into disputed versions, 219 carry a conflict note |

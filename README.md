@@ -22,7 +22,7 @@ npm run upload-images
 
 It checks that the AWS CLI is installed and that you're signed in (and tells you how to fix either), builds any missing thumbnails, then syncs:
 
-- `~/projects/claude-ancestry/staging/images/articles/` → `s3://champions-rest.com/images/articles/` (set `STAGING_DIR` to use another folder)
+- `public/images/articles/` → `s3://champions-rest.com/images/articles/`
 - `public/images/thumbs/` → `s3://champions-rest.com/images/thumbs/`
 
 Files already in the bucket are skipped. To see what would upload without uploading anything:

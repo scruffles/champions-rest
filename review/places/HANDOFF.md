@@ -19,10 +19,10 @@ So far this is a static mockup. It doesn't need to be interactive yet.
 |---|---|
 | Places (52, 38 with coordinates) | `review/places/places.json` (not committed) |
 | Period map sources | `review/places/maps.json` (not committed) |
-| Mockup source (design-canvas files) | `review/work/maps/lifemap/project/` (gitignored) |
-| Mockup images (old map, modern map, plates) | `review/work/maps/lifemap/img/` |
-| Image-building script | `review/work/maps/geo/align.cjs`; run with `node review/work/maps/geo/align.cjs` |
-| Downloaded scans and cached OSM tiles | `review/work/maps/dl/` |
+| Mockup source (design-canvas files) | `unpublished/maps/lifemap/project/` (gitignored) |
+| Mockup images (old map, modern map, plates) | `unpublished/maps/lifemap/img/` |
+| Image-building script | `unpublished/maps/geo/align.cjs`; run with `node unpublished/maps/geo/align.cjs` |
+| Downloaded scans and cached OSM tiles | `unpublished/maps/dl/` |
 | Published mockup | https://claude.ai/artifact/E8yjLFupeX4AnoHCGoUr39 ("Tom Allen Life Map", Design canvas type) |
 
 Copies of the mockup files were also in the old session's scratchpad, which gets cleared. The `review/work/maps/` copies are the ones to use.
@@ -30,7 +30,7 @@ Copies of the mockup files were also in the old session's scratchpad, which gets
 ### Updating the published mockup
 
 1. Read the artifact first (`Artifact action: read` on the URL).
-2. Publish to the same `url` with `root` set to `review/work/maps/lifemap` and the changed `project/*.dc.html` files.
+2. Publish to the same `url` with `root` set to `unpublished/maps/lifemap` and the changed `project/*.dc.html` files.
 3. Images are uploaded assets referenced as `/_blob/<id>`:
    - `old1875.jpg` → `/_blob/b52d190e5e32fab0de5465ba47528519`
    - `modern.jpg` → `/_blob/a0daffa96f67e731aef4d38a5c88edfc`
@@ -80,7 +80,7 @@ Copies of the mockup files were also in the old session's scratchpad, which gets
 
 ## Not done yet / next options
 
-1. ~~Check the rendered mockup.~~ Done 2026-11-17 (version 11). The pins sit on the right streets on both maps. Fixed: swipe moved to 600 so it no longer cuts the 417 Washington pin; Kelly and Daly labels no longer overlap; short timeline eras abbreviated (full name on hover); fight legend moved off the axis; OSM credit only in swipe mode; on America, the St. Louis label is clear of Kansas City, the map caption moved top-left, and Gulf of Mexico is visible. To preview locally, run `review/work/maps/geo/render-preview.cjs` (it substitutes `{{}}`, `sc-for`, `sc-if` and `dc-import`) and take headless Chrome screenshots.
+1. ~~Check the rendered mockup.~~ Done 2026-11-17 (version 11). The pins sit on the right streets on both maps. Fixed: swipe moved to 600 so it no longer cuts the 417 Washington pin; Kelly and Daly labels no longer overlap; short timeline eras abbreviated (full name on hover); fight legend moved off the axis; OSM credit only in swipe mode; on America, the St. Louis label is clear of Kansas City, the map caption moved top-left, and Gulf of Mexico is visible. To preview locally, run `unpublished/maps/geo/render-preview.cjs` (it substitutes `{{}}`, `sc-for`, `sc-if` and `dc-import`) and take headless Chrome screenshots.
 2. Find the 417 Washington building on Pictorial St. Louis plate 21 (or the right plate), and crop it for the place card.
 3. A proper georeference with more control points (Allmaps on the SHSMO IIIF image) instead of the 4-point affine fit.
 4. A river-islands fight-site view from the Studley 1870 map.

@@ -1,6 +1,6 @@
 # Articles with missing or damaged pages
 
-Hand-kept. Found while re-cutting clippings (batches up to id 859, 2026-11-14). Each of these has a clipping in `review/work/<id>/` that stops or starts mid-sentence, or could not be cut at all.
+Hand-kept. Found while re-cutting clippings (batches up to id 859, 2026-11-14). Each of these has a clipping (on the site, or in `unpublished/articles/<id>/` when it differs) that stops or starts mid-sentence, or could not be cut at all.
 
 A fresh download may not fix every one: the newspapers.com scans are themselves sometimes torn, cut short at the page edge, or too dark to read. Where the scan on the site has the same damage, the clipping stays partial and the article should say so.
 
