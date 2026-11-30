@@ -6,6 +6,8 @@
 - Files: everything now sits in three places: source in git, site images in `public/images/` (real files, no longer links into `~/projects/claude-ancestry`), and everything else worth keeping in a new gitignored `unpublished/` folder (see its `README.md`); `review/work/` is scratch again
 - `npm run upload-images` syncs `public/images/articles/` instead of the old staging folder
 - `scripts/import_articles.js` reads new articles from `unpublished/new-articles/`
+- Record page: 64 entries down to 44 and "Questionable" from 33 to 7. Garbled or unnamed opponents are matched to the real bout ("Geo Tex" and "George Nes" are George Iles, "Bob Sails" is Bob Smith, "Jim Sella" is Jim Gallagher), lists of several men are split into their bouts, and entries that aren't bouts (the 1883 saloon wrestling match, a weigh-in) are dropped; added Rooke 1877 and the India off-hand matches; Dan Daly 1888 is no longer marked Questionable
+- `bout-seeds.json` can now fix single fight entries (`fixes`: assign, split, drop) and mark a seeded bout `questionable`
 
 ### Fixed
 - Full-page links for 9 articles (062, 088, 091, 149, 206, 213, 218, 240, 250) pointed at files that didn't exist; they now point at the page on file
@@ -195,7 +197,9 @@
 - Maybe later: a facts page and a quotes page built from the index (`data/facts.js`, `data/quotes.js`)
 
 ### Record Page
-- Clean up the single-source entries ("Questionable": garbled or unknown opponents from one article each) and check the auto-made bouts against the old hand-made list
+- 7 entries are still Questionable (one unclear source each: Patsy Reardon, Johnny Dyer, John Dwyer, "Jones", Dublin Tricks, Bob Farrell, the India matches); confirm or drop them if better sources turn up
+- 16 undated fight mentions of men he fought more than once (McCoole, Goss, Posh Price, the Gallaghers, Davis) can't be placed and are left off; assign them in `bout-seeds.json` `fixes` where the article makes the bout clear
+- "Young Gould" is taken to be Jack Gould; the old hand-made list had a separate win over "Young". Check if a source settles it
 - Add more textual summaries and quotes to each entry (quotes are now in `data/quotes.js`)
 
 ### New Pages
@@ -238,4 +242,4 @@ As of 2026-11-30. Update these numbers whenever articles, crops, pages or transc
 | With the full page | 917 (96%) | 40 have none on file, all early articles (ids under 260): 25 link to a missing page, 15 never had one |
 | Reviewed and merged | 957 | Titles, summaries, focus and tags from `review/records/` |
 | Missing or damaged pages | 20 | Listed in `review/MISSING-PAGES.md` |
-| Indexed for facts | 957 | 3,571 claims grouped into 1,027 facts, 64 bouts and 225 quotes (`review/facts-index/`); 3 facts split into disputed versions, 219 carry a conflict note |
+| Indexed for facts | 957 | 3,571 claims grouped into 1,027 facts, 44 bouts and 225 quotes (`review/facts-index/`); 3 facts split into disputed versions, 219 carry a conflict note |

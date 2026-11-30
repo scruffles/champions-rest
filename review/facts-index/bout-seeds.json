@@ -1,5 +1,5 @@
 {
- "_note": "One entry per bout that an opponent had more than once, or that needs a fixed date. Fight entries are assigned to the seed for the same opponent with the nearest date (a result that disagrees counts as two years away). Opponents not listed get one bout per year automatically. Undated reports use the paper's date. Undated recollections are matched by 'hints' (words in the place or excerpt). 'ref' is the id the Biography's <Fight id> uses. 'result' fixes the main result when the count is wrong; the other results stay under 'disputed'.",
+ "_note": "One entry per bout that an opponent had more than once, or that needs a fixed date. Fight entries are assigned to the seed for the same opponent with the nearest date (a result that disagrees counts as two years away). Opponents not listed get one bout per year automatically. Undated reports use the paper's date. Undated recollections are matched by 'hints' (words in the place or excerpt). 'ref' is the id the Biography's <Fight id> uses. 'result' fixes the main result when the count is wrong; the other results stay under 'disputed'. \"questionable\": true flags a seeded bout as resting on weak sources. \"fixes\" corrects single fight entries by id (<article>.f<n>): \"split\" turns one entry naming several men into one entry per man (ids <id>-1, <id>-2 ...), \"assign\" puts an entry under a seed (for garbled or missing names), \"drop\" leaves out an entry that is not a bout (the value says why).",
  "seeds": [
   {
    "id": "white-1860",
@@ -61,6 +61,17 @@
    "date": "1862-07",
    "results": [
     "loss"
+   ]
+  },
+  {
+   "id": "clark-1862",
+   "opponents": [
+    "Clark",
+    "Clarke"
+   ],
+   "date": "1862",
+   "results": [
+    "win"
    ]
   },
   {
@@ -308,6 +319,17 @@
    "ref": "10"
   },
   {
+   "id": "rooke-1877",
+   "opponents": [
+    "George Rooke"
+   ],
+   "date": "1877",
+   "results": [
+    "forfeit",
+    "unknown"
+   ]
+  },
+  {
    "id": "cdavis-1878",
    "opponents": [
     "Charlie Davis"
@@ -351,6 +373,75 @@
     "forfeit",
     "unknown"
    ]
+  },
+  {
+   "id": "dan-daly-1888",
+   "opponents": [
+    "Dan Daly"
+   ],
+   "date": "1888-06-17",
+   "results": [
+    "loss"
+   ]
+  },
+  {
+   "id": "india-offhand",
+   "opponents": [
+    "Unnamed (off-hand matches in India)"
+   ],
+   "date": "",
+   "results": [
+    "win"
+   ],
+   "questionable": true
   }
- ]
+ ],
+ "fixes": {
+  "split": {
+   "007.f2": [
+    "Waggoner",
+    "Clarke",
+    "Wight",
+    "Young Gould",
+    "Bingey Rose"
+   ],
+   "266.f10": [
+    "Bill Thorne",
+    "Peter Millard",
+    "Mike Cocklin"
+   ]
+  },
+  "assign": {
+   "007.f2-4": "gould-1861",
+   "007.f6": "iles-1866",
+   "521.f10": "iles-1866",
+   "180.f8": "goss-1867",
+   "148.f11": "goss-1867",
+   "562.f15": "mccoole-1869-06",
+   "291.f13": "mccoole-1869-06",
+   "318.f1": "mccoole-1869-06",
+   "404.f1": "mace-1870",
+   "035.f1": "mace-1870",
+   "577.f17": "jgallagher-1870",
+   "562.f21": "hogan-1873",
+   "530.f1": "rooke-1875",
+   "111.f1": "goss-1876",
+   "084.f3": "connor-1861",
+   "291.f6": "smith-1864",
+   "303.f3": "clark-1862",
+   "303.f4": "gould-1861",
+   "465.f5": "gould-1861",
+   "577.f22": "white-1860",
+   "264.f2": "india-offhand",
+   "264.f3": "india-offhand",
+   "092.f2": "rooke-1875",
+   "094.f8": "rooke-1875"
+  },
+  "drop": {
+   "084.f7": "Opponent unreadable (\"Sse\"); a £25, ten-round win that cannot be placed",
+   "108.f1": "Impromptu wrestling match in his saloon, not a fight",
+   "678.f1": "Weigh-in noted in a sports column; no match is named",
+   "725.f2": "Not a bout: says he was disgraced, not beaten, by Coburn"
+  }
+ }
 }

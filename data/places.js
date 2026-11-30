@@ -245,9 +245,7 @@ export const places = [
    "492",
    "493"
   ],
-  "fights": [
-   "bill-richards-1883"
-  ],
+  "fights": [],
   "notes": "Allen lived upstairs. Next door to Tom Kelly's and two doors from Jack Looney's (1883), a few doors east of Dan Daly's (1901). In July 1892 the block was said to be about to be torn down, but he was still there in 1903. Fact 011 ('opened a saloon on Market Street near Seventh' in 1870) is a retrospective and probably means this saloon.",
   "level": "downtown"
  },

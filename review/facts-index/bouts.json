@@ -259,13 +259,13 @@
    "result": [
     [
      "win",
-     10
+     11
     ]
    ],
    "place": [
     [
      "England",
-     5
+     6
     ],
     [
      "Birmingham district",
@@ -282,15 +282,15 @@
      2
     ],
     [
+     "22",
+     2
+    ],
+    [
      "sixteen",
      2
     ],
     [
      "10",
-     1
-    ],
-    [
-     "22",
      1
     ]
    ],
@@ -304,15 +304,15 @@
      2
     ],
     [
+     "50 minutes",
+     1
+    ],
+    [
      "one hour and ten minutes",
      1
     ],
     [
      "22 minutes",
-     1
-    ],
-    [
-     "twenty minutes",
      1
     ]
    ],
@@ -322,20 +322,21 @@
      6
     ],
     [
+     "10 pounds a side",
+     2
+    ],
+    [
      "twenty pounds a side",
      1
     ],
     [
      "$25 a side",
      1
-    ],
-    [
-     "10 pounds a side",
-     1
     ]
    ],
    "rules": [],
    "articles": [
+    "084",
     "148",
     "203",
     "291",
@@ -360,6 +361,24 @@
     "909.c20"
    ],
    "entries": [
+    {
+     "fid": "084.f3",
+     "article": "084",
+     "published": "1876-09-08",
+     "opponent": "Morris",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "England",
+     "result": "win",
+     "rounds": "22",
+     "duration": "50 minutes",
+     "stakes": "10 pounds a side",
+     "rules": "",
+     "excerpt": "He got the best of Morris in twen ty-two rounds and fifty minutes.",
+     "reported_as": "record",
+     "notes": "Printed as 'Mor Conner' at first mention, 'Morris' after.",
+     "opponent_canonical": "Morris"
+    },
     {
      "fid": "148.f3",
      "article": "148",
@@ -567,7 +586,7 @@
     ],
     [
      "unknown",
-     2
+     3
     ]
    ],
    "place": [
@@ -631,7 +650,7 @@
     ],
     [
      "5 pounds a side",
-     1
+     2
     ],
     [
      "£10 a side",
@@ -657,6 +676,7 @@
     "354",
     "521",
     "562",
+    "577",
     "909"
    ],
    "claims": [
@@ -835,6 +855,24 @@
      "opponent_canonical": "Jack White"
     },
     {
+     "fid": "577.f22",
+     "article": "577",
+     "published": "1876-09-08",
+     "opponent": "Jack Wned",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "unknown",
+     "rounds": "",
+     "duration": "",
+     "stakes": "5 pounds a side",
+     "rules": "",
+     "excerpt": "tor £5aside. The result was satisfactory Allen, so he next tacklea",
+     "reported_as": "recollection",
+     "notes": "Name garbled in the text. The result is not clearly stated; the record reads 'satisfactory Allen'.",
+     "opponent_canonical": "Jack Wned"
+    },
+    {
      "fid": "909.f1",
      "article": "909",
      "published": "1895-03-31",
@@ -867,7 +905,7 @@
    "result": [
     [
      "win",
-     2
+     3
     ],
     [
      "loss",
@@ -888,9 +926,23 @@
      1
     ]
    ],
-   "rounds": [],
-   "duration": [],
+   "rounds": [
+    [
+     "10",
+     1
+    ]
+   ],
+   "duration": [
+    [
+     "29 minutes",
+     1
+    ]
+   ],
    "stakes": [
+    [
+     "£25 a side at 10 stone",
+     1
+    ],
     [
      "$25 side bet",
      1
@@ -906,18 +958,38 @@
    ],
    "rules": [],
    "articles": [
+    "007",
     "234",
     "266",
     "303",
     "465"
    ],
    "claims": [
+    "007.c11",
     "234.c2",
     "266.c2",
     "303.c5",
     "465.c6"
    ],
    "entries": [
+    {
+     "fid": "007.f2-1",
+     "article": "007",
+     "published": "1869-01-13",
+     "opponent": "Waggoner",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
+     "rounds": "10",
+     "duration": "29 minutes",
+     "stakes": "£25 a side at 10 stone",
+     "rules": "",
+     "excerpt": "He beat Waggoner, Clarke, Wight, Young Gouid aod Bingey Roee, for £25 a sCo. at 10 stone, in ten rounds, i» 29 minutes.",
+     "reported_as": "record",
+     "notes": "The text names five men together; it does not say whether these were one bout or several. (split from 007.f2)",
+     "opponent_canonical": "Waggoner"
+    },
     {
      "fid": "234.f1",
      "article": "234",
@@ -1017,17 +1089,21 @@
    "result": [
     [
      "win",
-     12
+     14
     ],
     [
      "loss",
+     1
+    ],
+    [
+     "unknown",
      1
     ]
    ],
    "place": [
     [
      "England",
-     5
+     6
     ],
     [
      "Birmingham district",
@@ -1048,6 +1124,10 @@
      2
     ],
     [
+     "10",
+     1
+    ],
+    [
      "eleven",
      1
     ]
@@ -1056,6 +1136,10 @@
     [
      "1 hour 22 minutes",
      3
+    ],
+    [
+     "29 minutes",
+     1
     ],
     [
      "50 minutes",
@@ -1067,10 +1151,6 @@
     ],
     [
      "one hour and five minutes",
-     1
-    ],
-    [
-     "55 minutes",
      1
     ]
    ],
@@ -1084,25 +1164,27 @@
      2
     ],
     [
+     "£25 each",
+     2
+    ],
+    [
+     "£25 a side at 10 stone",
+     1
+    ],
+    [
      "5 a side (printed; hint says £15)",
-     1
-    ],
-    [
-     "$2060 (printed; possibly $200)",
-     1
-    ],
-    [
-     "$100 (£20) a side",
      1
     ]
    ],
    "rules": [],
    "articles": [
+    "007",
     "084",
     "148",
     "203",
     "234",
     "266",
+    "303",
     "307",
     "352",
     "354",
@@ -1128,6 +1210,24 @@
     "909.c21"
    ],
    "entries": [
+    {
+     "fid": "007.f2-4",
+     "article": "007",
+     "published": "1869-01-13",
+     "opponent": "Young Gould",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
+     "rounds": "10",
+     "duration": "29 minutes",
+     "stakes": "£25 a side at 10 stone",
+     "rules": "",
+     "excerpt": "He beat Waggoner, Clarke, Wight, Young Gouid aod Bingey Roee, for £25 a sCo. at 10 stone, in ten rounds, i» 29 minutes.",
+     "reported_as": "record",
+     "notes": "The text names five men together; it does not say whether these were one bout or several. (split from 007.f2)",
+     "opponent_canonical": "Jack Gould"
+    },
     {
      "fid": "084.f4",
      "article": "084",
@@ -1219,6 +1319,24 @@
      "opponent_canonical": "Jack Gould"
     },
     {
+     "fid": "303.f4",
+     "article": "303",
+     "published": "1869-01-13",
+     "opponent": "Tony Gould",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "England",
+     "result": "unknown",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "His principal battles were with Waggoner, White Clark, Tony Gould, Bingey Rose, J. Parkinson, P. Price, George Jils [?], Joe Goss and Bob Smith—the latter a colored man, who won the fight.",
+     "reported_as": "record",
+     "notes": "Result not given; the paper says Allen won most of these.",
+     "opponent_canonical": "Tony Gould"
+    },
+    {
      "fid": "307.f5",
      "article": "307",
      "published": "1869-02-24",
@@ -1271,6 +1389,24 @@
      "reported_as": "record",
      "notes": "",
      "opponent_canonical": "Jack Gould"
+    },
+    {
+     "fid": "465.f5",
+     "article": "465",
+     "published": "1873-09-23",
+     "opponent": "Young",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
+     "rounds": "",
+     "duration": "",
+     "stakes": "£25 each",
+     "rules": "",
+     "excerpt": "Rose, Clark, Wright, Wagner, Young and Gould",
+     "reported_as": "record",
+     "notes": "Early bout at ten stone; part of a list of early wins.",
+     "opponent_canonical": "John Young"
     },
     {
      "fid": "465.f6",
@@ -1842,7 +1978,7 @@
   {
    "id": "clark-1862",
    "opponent": "Clark",
-   "auto": true,
+   "auto": false,
    "date": [
     [
      "1862",
@@ -1852,10 +1988,18 @@
    "result": [
     [
      "win",
+     3
+    ],
+    [
+     "unknown",
      1
     ]
    ],
    "place": [
+    [
+     "England",
+     1
+    ],
     [
      "Birmingham district",
      1
@@ -1863,25 +2007,82 @@
    ],
    "rounds": [
     [
+     "10",
+     1
+    ],
+    [
      "20",
      1
     ]
    ],
    "duration": [
     [
+     "29 minutes",
+     1
+    ],
+    [
      "30 minutes",
      1
     ]
    ],
-   "stakes": [],
+   "stakes": [
+    [
+     "£25 a side at 10 stone",
+     1
+    ],
+    [
+     "£25 each",
+     1
+    ]
+   ],
    "rules": [],
    "articles": [
-    "307"
+    "007",
+    "303",
+    "307",
+    "465"
    ],
    "claims": [
-    "307.c11"
+    "307.c11",
+    "465.c4"
    ],
    "entries": [
+    {
+     "fid": "007.f2-2",
+     "article": "007",
+     "published": "1869-01-13",
+     "opponent": "Clarke",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
+     "rounds": "10",
+     "duration": "29 minutes",
+     "stakes": "£25 a side at 10 stone",
+     "rules": "",
+     "excerpt": "He beat Waggoner, Clarke, Wight, Young Gouid aod Bingey Roee, for £25 a sCo. at 10 stone, in ten rounds, i» 29 minutes.",
+     "reported_as": "record",
+     "notes": "The text names five men together; it does not say whether these were one bout or several. (split from 007.f2)",
+     "opponent_canonical": "Clarke"
+    },
+    {
+     "fid": "303.f3",
+     "article": "303",
+     "published": "1869-01-13",
+     "opponent": "White Clark",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "England",
+     "result": "unknown",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "His principal battles were with Waggoner, White Clark, Tony Gould, Bingey Rose, J. Parkinson, P. Price, George Jils [?], Joe Goss and Bob Smith—the latter a colored man, who won the fight.",
+     "reported_as": "record",
+     "notes": "Result not given; the paper says Allen won most of these.",
+     "opponent_canonical": "White Clark"
+    },
     {
      "fid": "307.f4",
      "article": "307",
@@ -1898,6 +2099,24 @@
      "excerpt": "defeated Clark n 30 minutes, 20 rounds, in the same district",
      "reported_as": "record",
      "notes": "Printed 'n 30 minutes' (OCR for 'in'); 'the same district' taken as Birmingham.",
+     "opponent_canonical": "Clark"
+    },
+    {
+     "fid": "465.f2",
+     "article": "465",
+     "published": "1873-09-23",
+     "opponent": "Clark",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
+     "rounds": "",
+     "duration": "",
+     "stakes": "£25 each",
+     "rules": "",
+     "excerpt": "Rose, Clark, Wright, Wagner, Young and Gould",
+     "reported_as": "record",
+     "notes": "Early bout at ten stone; part of a list of early wins.",
      "opponent_canonical": "Clark"
     }
    ]
@@ -1927,7 +2146,7 @@
    "result": [
     [
      "win",
-     13
+     14
     ],
     [
      "unknown",
@@ -1951,7 +2170,7 @@
    "rounds": [
     [
      "10",
-     7
+     8
     ],
     [
      "ten",
@@ -1968,15 +2187,15 @@
      4
     ],
     [
+     "29 minutes",
+     2
+    ],
+    [
      "twenty minutes",
      1
     ],
     [
      "twenty-nine minutes",
-     1
-    ],
-    [
-     "29 minutes",
      1
     ],
     [
@@ -1990,6 +2209,10 @@
      6
     ],
     [
+     "£25 a side at 10 stone",
+     1
+    ],
+    [
      "$250",
      1
     ],
@@ -2000,14 +2223,11 @@
     [
      "fifty pounds a side",
      1
-    ],
-    [
-     "$250 a side",
-     1
     ]
    ],
    "rules": [],
    "articles": [
+    "007",
     "148",
     "203",
     "234",
@@ -2039,6 +2259,24 @@
     "909.c23"
    ],
    "entries": [
+    {
+     "fid": "007.f2-5",
+     "article": "007",
+     "published": "1869-01-13",
+     "opponent": "Bingey Rose",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
+     "rounds": "10",
+     "duration": "29 minutes",
+     "stakes": "£25 a side at 10 stone",
+     "rules": "",
+     "excerpt": "He beat Waggoner, Clarke, Wight, Young Gouid aod Bingey Roee, for £25 a sCo. at 10 stone, in ten rounds, i» 29 minutes.",
+     "reported_as": "record",
+     "notes": "The text names five men together; it does not say whether these were one bout or several. (split from 007.f2)",
+     "opponent_canonical": "Bingy Rose"
+    },
     {
      "fid": "148.f6",
      "article": "148",
@@ -2318,7 +2556,7 @@
    "result": [
     [
      "loss",
-     16
+     17
     ],
     [
      "unknown",
@@ -2328,7 +2566,7 @@
    "place": [
     [
      "England",
-     6
+     7
     ],
     [
      "Liverpool",
@@ -2389,11 +2627,11 @@
      1
     ],
     [
-     "five pounds a side",
+     "£50 a side",
      1
     ],
     [
-     "$25 a side",
+     "five pounds a side",
      1
     ]
    ],
@@ -2406,6 +2644,7 @@
     "234",
     "264",
     "266",
+    "291",
     "303",
     "307",
     "352",
@@ -2564,6 +2803,24 @@
      "reported_as": "record",
      "notes": "Bob Smith, the 'Liverpool Black'. Not the same as the off-hand Bob Smith match in 264.",
      "opponent_canonical": "Bob Smith"
+    },
+    {
+     "fid": "291.f6",
+     "article": "291",
+     "published": "1875-03-16",
+     "opponent": "Bob Sails",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "England",
+     "result": "loss",
+     "rounds": "",
+     "duration": "unknown (printed '? hours and 40 minutes')",
+     "stakes": "£50 a side",
+     "rules": "",
+     "excerpt": "Beaten by Bob Sails a colored man, of Fulton Market,",
+     "reported_as": "record",
+     "notes": "The 'Fulton Market' reference is odd for an English bout; the line is badly garbled.",
+     "opponent_canonical": "Bob Sails"
     },
     {
      "fid": "303.f10",
@@ -3665,7 +3922,7 @@
    "result": [
     [
      "win",
-     13
+     15
     ],
     [
      "unknown",
@@ -3675,7 +3932,7 @@
    "place": [
     [
      "England",
-     6
+     7
     ],
     [
      "near Birmingham",
@@ -3684,12 +3941,12 @@
    ],
    "rounds": [
     [
-     "15",
-     3
+     "17",
+     4
     ],
     [
-     "17",
-     2
+     "15",
+     3
     ],
     [
      "18",
@@ -3711,6 +3968,10 @@
     ],
     [
      "1 hour 2 minutes",
+     2
+    ],
+    [
+     "62 minutes",
      1
     ],
     [
@@ -3720,20 +3981,20 @@
     [
      "1 hour and 4 minutes",
      1
-    ],
-    [
-     "56 minutes",
-     1
     ]
    ],
    "stakes": [
     [
      "£25 a side",
-     3
+     4
     ],
     [
      "100 pounds a side",
      2
+    ],
+    [
+     "£25 a side, catch weight",
+     1
     ],
     [
      "£100 a side",
@@ -3742,14 +4003,11 @@
     [
      "one hundred pounds a side",
      1
-    ],
-    [
-     "$500 a side",
-     1
     ]
    ],
    "rules": [],
    "articles": [
+    "007",
     "084",
     "148",
     "203",
@@ -3762,6 +4020,7 @@
     "354",
     "465",
     "517",
+    "521",
     "562",
     "577",
     "909"
@@ -3784,6 +4043,24 @@
     "909.c27"
    ],
    "entries": [
+    {
+     "fid": "007.f6",
+     "article": "007",
+     "published": "1869-01-13",
+     "opponent": "Geo Tex",
+     "date": "1868-06-13",
+     "date_precision": "day",
+     "place": "",
+     "result": "win",
+     "rounds": "17",
+     "duration": "62 minutes",
+     "stakes": "£25 a side, catch weight",
+     "rules": "",
+     "excerpt": "He beat Geo Tex at catch wei-ht for £25 aside In iT rounds in 62 minu‘es",
+     "reported_as": "record",
+     "notes": "Rounds printed as iT and year as 1568; both read with low confidence.",
+     "opponent_canonical": "Geo Tex"
+    },
     {
      "fid": "084.f11",
      "article": "084",
@@ -4001,6 +4278,24 @@
      "opponent_canonical": "George Iles"
     },
     {
+     "fid": "521.f10",
+     "article": "521",
+     "published": "1875-06-20",
+     "opponent": "George Nes",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "England",
+     "result": "win",
+     "rounds": "17",
+     "duration": "1 hour 2 minutes",
+     "stakes": "£25 a side",
+     "rules": "",
+     "excerpt": "Beat Gcoorge Nes, June 13, 125, £25 a side; 1",
+     "reported_as": "record",
+     "notes": "Year printed as '125' and left blank.",
+     "opponent_canonical": "George Nes"
+    },
+    {
      "fid": "562.f11",
      "article": "562",
      "published": "1876-07-17",
@@ -4070,22 +4365,22 @@
      5
     ],
     [
-     "1870",
-     3
+     "1867-03",
+     4
     ],
     [
-     "1867-03",
+     "1870",
      3
     ]
    ],
    "result": [
     [
      "draw",
-     23
+     24
     ],
     [
      "unknown",
-     6
+     7
     ],
     [
      "loss",
@@ -4128,11 +4423,11 @@
      2
     ],
     [
-     "14",
-     1
+     "thirty-four",
+     2
     ],
     [
-     "thirty-four",
+     "14",
      1
     ]
    ],
@@ -4161,7 +4456,7 @@
    "stakes": [
     [
      "£100 a side",
-     3
+     4
     ],
     [
      "100 pounds a side",
@@ -4186,6 +4481,8 @@
     "057",
     "082",
     "084",
+    "148",
+    "180",
     "194",
     "195",
     "196",
@@ -4321,6 +4618,42 @@
      "reported_as": "record",
      "notes": "From the Enquirer's account of Goss's career; the year follows the nine-years-earlier reference in the 1876 Post-Dispatch item.",
      "opponent_canonical": "Joe Goss"
+    },
+    {
+     "fid": "148.f11",
+     "article": "148",
+     "published": "1892-09-18",
+     "opponent": "unknown",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "unknown",
+     "rounds": "thirty-four",
+     "duration": "",
+     "stakes": "£100 a side",
+     "rules": "",
+     "excerpt": "Thirty-four rounds. A ae aot fet ae",
+     "reported_as": "record",
+     "notes": "Opponent, date and result unreadable in OCR. The hint's Joe Goss 1867 is not in the text.",
+     "opponent_canonical": "unknown"
+    },
+    {
+     "fid": "180.f8",
+     "article": "180",
+     "published": "1899-02-27",
+     "opponent": "unknown",
+     "date": "1867-03",
+     "date_precision": "month",
+     "place": "",
+     "result": "draw",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "fought several stiff battles, including a draw with Joe Ge in March, 1867.",
+     "reported_as": "recollection",
+     "notes": "Opponent printed as 'Joe Ge'; the name is cut off in the scan, so left as unknown. Place not given.",
+     "opponent_canonical": "unknown"
     },
     {
      "fid": "194.f1",
@@ -4829,65 +5162,19 @@
    ]
   },
   {
-   "id": "unknown-1867",
-   "opponent": "unknown",
-   "auto": true,
-   "date": [
-    [
-     "1867-03",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "draw",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "180"
-   ],
-   "claims": [],
-   "entries": [
-    {
-     "fid": "180.f8",
-     "article": "180",
-     "published": "1899-02-27",
-     "opponent": "unknown",
-     "date": "1867-03",
-     "date_precision": "month",
-     "place": "",
-     "result": "draw",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "fought several stiff battles, including a draw with Joe Ge in March, 1867.",
-     "reported_as": "recollection",
-     "notes": "Opponent printed as 'Joe Ge'; the name is cut off in the scan, so left as unknown. Place not given.",
-     "opponent_canonical": "unknown"
-    }
-   ]
-  },
-  {
    "id": "bill-thorne-1867",
    "opponent": "Bill Thorne",
    "auto": true,
    "date": [
     [
      "1867",
-     1
+     2
     ]
    ],
    "result": [
     [
      "forfeit",
-     1
+     2
     ]
    ],
    "place": [],
@@ -4897,14 +5184,20 @@
     [
      "$250 deposit",
      1
+    ],
+    [
+     "$250 (£50) each",
+     1
     ]
    ],
    "rules": [],
    "articles": [
-    "234"
+    "234",
+    "266"
    ],
    "claims": [
-    "234.c11"
+    "234.c11",
+    "266.c11"
    ],
    "entries": [
     {
@@ -4924,6 +5217,24 @@
      "reported_as": "recollection",
      "notes": "Thorne forfeited his $250 rather than fight Allen.",
      "opponent_canonical": "Bill Thorne"
+    },
+    {
+     "fid": "266.f10-1",
+     "article": "266",
+     "published": "1894",
+     "opponent": "Bill Thorne",
+     "date": "1867",
+     "date_precision": "approx",
+     "place": "",
+     "result": "forfeit",
+     "rounds": "",
+     "duration": "",
+     "stakes": "$250 (£50) each",
+     "rules": "",
+     "excerpt": "received two forfeits of $250 (£50) each from Bill Thorpe, Peter Millard and Mike Cocklin.",
+     "reported_as": "record",
+     "notes": "Forfeits from three men although the text says two. Which match each forfeit belongs to is not stated. (split from 266.f10)",
+     "opponent_canonical": "Bill Thorne"
     }
    ]
   },
@@ -4934,13 +5245,13 @@
    "date": [
     [
      "1867",
-     1
+     2
     ]
    ],
    "result": [
     [
      "forfeit",
-     1
+     2
     ]
    ],
    "place": [],
@@ -4950,11 +5261,16 @@
     [
      "$250 deposit",
      1
+    ],
+    [
+     "$250 (£50) each",
+     1
     ]
    ],
    "rules": [],
    "articles": [
-    "234"
+    "234",
+    "266"
    ],
    "claims": [
     "234.c12"
@@ -4977,6 +5293,24 @@
      "reported_as": "recollection",
      "notes": "Cocklin forfeited his $250 rather than fight Allen.",
      "opponent_canonical": "Mike Cocklin"
+    },
+    {
+     "fid": "266.f10-3",
+     "article": "266",
+     "published": "1894",
+     "opponent": "Mike Cocklin",
+     "date": "1867",
+     "date_precision": "approx",
+     "place": "",
+     "result": "forfeit",
+     "rounds": "",
+     "duration": "",
+     "stakes": "$250 (£50) each",
+     "rules": "",
+     "excerpt": "received two forfeits of $250 (£50) each from Bill Thorpe, Peter Millard and Mike Cocklin.",
+     "reported_as": "record",
+     "notes": "Forfeits from three men although the text says two. Which match each forfeit belongs to is not stated. (split from 266.f10)",
+     "opponent_canonical": "Mike Cocklin"
     }
    ]
   },
@@ -4987,13 +5321,13 @@
    "date": [
     [
      "1867",
-     1
+     2
     ]
    ],
    "result": [
     [
      "forfeit",
-     1
+     2
     ]
    ],
    "place": [],
@@ -5003,11 +5337,16 @@
     [
      "$250 deposit",
      1
+    ],
+    [
+     "$250 (£50) each",
+     1
     ]
    ],
    "rules": [],
    "articles": [
-    "234"
+    "234",
+    "266"
    ],
    "claims": [
     "234.c13"
@@ -5030,45 +5369,12 @@
      "reported_as": "recollection",
      "notes": "Millard forfeited his $250 rather than fight Allen.",
      "opponent_canonical": "Peter Millard"
-    }
-   ]
-  },
-  {
-   "id": "bill-thorpe-peter-millard-and-mike-cocklin-1867",
-   "opponent": "Bill Thorpe, Peter Millard and Mike Cocklin",
-   "auto": true,
-   "date": [
-    [
-     "1867",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "forfeit",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [
-    [
-     "$250 (£50) each",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "266"
-   ],
-   "claims": [],
-   "entries": [
+    },
     {
-     "fid": "266.f10",
+     "fid": "266.f10-2",
      "article": "266",
      "published": "1894",
-     "opponent": "Bill Thorpe, Peter Millard and Mike Cocklin",
+     "opponent": "Peter Millard",
      "date": "1867",
      "date_precision": "approx",
      "place": "",
@@ -5079,8 +5385,8 @@
      "rules": "",
      "excerpt": "received two forfeits of $250 (£50) each from Bill Thorpe, Peter Millard and Mike Cocklin.",
      "reported_as": "record",
-     "notes": "Forfeits from three men although the text says two. Which match each forfeit belongs to is not stated.",
-     "opponent_canonical": "Bill Thorpe, Peter Millard and Mike Cocklin"
+     "notes": "Forfeits from three men although the text says two. Which match each forfeit belongs to is not stated. (split from 266.f10)",
+     "opponent_canonical": "Peter Millard"
     }
    ]
   },
@@ -5191,69 +5497,6 @@
      "reported_as": "report",
      "notes": "Match made by friends, then called off without forfeit. The OCR of the key verb ('Gngen Wi') is unclear; the title says it was called off.",
      "opponent_canonical": "Mike McCoole"
-    }
-   ]
-  },
-  {
-   "id": "geo-tex-1868",
-   "opponent": "Geo Tex",
-   "auto": true,
-   "date": [
-    [
-     "1868-06-13",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [
-    [
-     "17",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "62 minutes",
-     1
-    ]
-   ],
-   "stakes": [
-    [
-     "£25 a side, catch weight",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "007"
-   ],
-   "claims": [
-    "007.c15"
-   ],
-   "entries": [
-    {
-     "fid": "007.f6",
-     "article": "007",
-     "published": "1869-01-13",
-     "opponent": "Geo Tex",
-     "date": "1868-06-13",
-     "date_precision": "day",
-     "place": "",
-     "result": "win",
-     "rounds": "17",
-     "duration": "62 minutes",
-     "stakes": "£25 a side, catch weight",
-     "rules": "",
-     "excerpt": "He beat Geo Tex at catch wei-ht for £25 aside In iT rounds in 62 minu‘es",
-     "reported_as": "record",
-     "notes": "Rounds printed as iT and year as 1568; both read with low confidence.",
-     "opponent_canonical": "Geo Tex"
     }
    ]
   },
@@ -7167,7 +7410,7 @@
    "date": [
     [
      "1869-06-15",
-     21
+     22
     ],
     [
      "1869",
@@ -7185,7 +7428,7 @@
    "result": [
     [
      "unknown",
-     29
+     30
     ],
     [
      "loss",
@@ -7193,7 +7436,7 @@
     ],
     [
      "draw",
-     8
+     10
     ],
     [
      "win",
@@ -7222,18 +7465,18 @@
      2
     ],
     [
-     "Foster's Island, below St. Louis",
-     1
+     "America",
+     2
     ]
    ],
    "rounds": [
     [
      "9",
-     6
+     7
     ],
     [
      "7",
-     2
+     3
     ],
     [
      "nine",
@@ -7251,7 +7494,7 @@
    "duration": [
     [
      "14 minutes",
-     2
+     4
     ],
     [
      "twelve minutes",
@@ -7273,7 +7516,7 @@
    "stakes": [
     [
      "$1,000 a side",
-     5
+     6
     ],
     [
      "$1,000",
@@ -7335,9 +7578,11 @@
     "273",
     "274",
     "281",
+    "291",
     "315",
     "316",
     "317",
+    "318",
     "319",
     "321",
     "322",
@@ -7362,6 +7607,7 @@
     "465",
     "521",
     "536",
+    "562",
     "577",
     "620",
     "637",
@@ -7412,6 +7658,7 @@
     "315.c2",
     "316.c1",
     "317.c2",
+    "318.c3",
     "319.c4",
     "321.c1",
     "321.c3",
@@ -8029,6 +8276,24 @@
      "opponent_canonical": "Mike McCoole"
     },
     {
+     "fid": "291.f13",
+     "article": "291",
+     "published": "1875-03-16",
+     "opponent": "unknown",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "America",
+     "result": "draw",
+     "rounds": "9",
+     "duration": "14 minutes",
+     "stakes": "$5,000",
+     "rules": "",
+     "excerpt": "a draw, for $5,000, lasting 14 minutes, 9 rounds.",
+     "reported_as": "record",
+     "notes": "Opponent printed 'Fought e MoeGoo! le' and cannot be read; may be McCoole.",
+     "opponent_canonical": "unknown"
+    },
+    {
      "fid": "315.f1",
      "article": "315",
      "published": "1869-04-25",
@@ -8081,6 +8346,24 @@
      "reported_as": "report",
      "notes": "Planned bout, not yet fought when the article was printed. The text prints 'Jane' for June. The text is heavily garbled; the arrest place, date and magistrate are not legible, so the hint's Storrs' township and Squire Sedam details are left out.",
      "opponent_canonical": "Mike McCoole"
+    },
+    {
+     "fid": "318.f1",
+     "article": "318",
+     "published": "1869-05-26",
+     "opponent": "unknown",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "unknown",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "is rapidly approaching the splenaid physical condition whien he deems it",
+     "reported_as": "report",
+     "notes": "Opponent not named in this article. Printed as a reprint of the Cincinnati Enquirer of 24 May 1869, so 'yesterday' is 1869-05-23.",
+     "opponent_canonical": "unknown"
     },
     {
      "fid": "319.f1",
@@ -8533,6 +8816,24 @@
      "opponent_canonical": "Mike McCoole"
     },
     {
+     "fid": "562.f15",
+     "article": "562",
+     "published": "1876-07-17",
+     "opponent": "unknown",
+     "date": "1869-06-15",
+     "date_precision": "day",
+     "place": "",
+     "result": "draw",
+     "rounds": "7",
+     "duration": "14 minutes",
+     "stakes": "$1,000 a side",
+     "rules": "",
+     "excerpt": "$1,000 a side, 7 rounds in 14 minutes, June 15, 1869",
+     "reported_as": "recollection",
+     "notes": "Opponent printed as 'Fought M ie'; not identified in the article. Allen had the best of it; the ring was broken into and the fight declared a draw.",
+     "opponent_canonical": "unknown"
+    },
+    {
      "fid": "577.f14",
      "article": "577",
      "published": "1876-09-08",
@@ -8693,69 +8994,6 @@
      "reported_as": "record",
      "notes": "Printed as 'Tom Alien' (OCR). Listed in a column of champions' rematches.",
      "opponent_canonical": "Mike McCoole"
-    }
-   ]
-  },
-  {
-   "id": "unknown-1869",
-   "opponent": "unknown",
-   "auto": true,
-   "date": [
-    [
-     "1869-06-15",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "draw",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [
-    [
-     "7",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "14 minutes",
-     1
-    ]
-   ],
-   "stakes": [
-    [
-     "$1,000 a side",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "562"
-   ],
-   "claims": [
-    "562.c23"
-   ],
-   "entries": [
-    {
-     "fid": "562.f15",
-     "article": "562",
-     "published": "1876-07-17",
-     "opponent": "unknown",
-     "date": "1869-06-15",
-     "date_precision": "day",
-     "place": "",
-     "result": "draw",
-     "rounds": "7",
-     "duration": "14 minutes",
-     "stakes": "$1,000 a side",
-     "rules": "",
-     "excerpt": "$1,000 a side, 7 rounds in 14 minutes, June 15, 1869",
-     "reported_as": "recollection",
-     "notes": "Opponent printed as 'Fought M ie'; not identified in the article. Allen had the best of it; the ring was broken into and the fight declared a draw.",
-     "opponent_canonical": "unknown"
     }
    ]
   },
@@ -10264,7 +10502,7 @@
     ],
     [
      "1870-05",
-     7
+     8
     ],
     [
      "1869",
@@ -10274,7 +10512,7 @@
    "result": [
     [
      "loss",
-     42
+     44
     ],
     [
      "unknown",
@@ -10288,7 +10526,7 @@
    "place": [
     [
      "near New Orleans",
-     11
+     13
     ],
     [
      "New Orleans",
@@ -10377,6 +10615,7 @@
     "030",
     "033",
     "034",
+    "035",
     "042",
     "049",
     "050",
@@ -10417,6 +10656,7 @@
     "399",
     "400",
     "401",
+    "404",
     "405",
     "427",
     "429",
@@ -10452,6 +10692,7 @@
     "030.c3",
     "033.c5",
     "034.c4",
+    "035.c3",
     "042.c6",
     "049.c6",
     "050.c9",
@@ -10497,6 +10738,7 @@
     "399.c1",
     "400.c1",
     "401.c1",
+    "404.c4",
     "405.c2",
     "427.c5",
     "429.c4",
@@ -10617,6 +10859,24 @@
      "reported_as": "report",
      "notes": "Planned bout; the text does not say it was fought. Mace is printed without a first name.",
      "opponent_canonical": "Jem Mace"
+    },
+    {
+     "fid": "035.f1",
+     "article": "035",
+     "published": "1870-05-18",
+     "opponent": "unknown",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "near New Orleans",
+     "result": "loss",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "admits the aefeat he received at the hancs of antagonist pear New Orleans",
+     "reported_as": "report",
+     "notes": "Opponent not named in the text; the hint's identification with Mace is not stated here.",
+     "opponent_canonical": "unknown"
     },
     {
      "fid": "042.f1",
@@ -11357,6 +11617,24 @@
      "opponent_canonical": "Jem Mace"
     },
     {
+     "fid": "404.f1",
+     "article": "404",
+     "published": "1870-05-18",
+     "opponent": "unknown",
+     "date": "1870-05",
+     "date_precision": "month",
+     "place": "near New Orleans",
+     "result": "loss",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "Allen admits the defeat he received ut the hands",
+     "reported_as": "report",
+     "notes": "Opponent not named in this sentence; the context (the New Orleans fight, Mace named as the exception in the challenge) points to Jem Mace.",
+     "opponent_canonical": "unknown"
+    },
+    {
      "fid": "405.f1",
      "article": "405",
      "published": "1870-05-22",
@@ -11863,59 +12141,6 @@
    ]
   },
   {
-   "id": "unknown-1870",
-   "opponent": "unknown",
-   "auto": true,
-   "date": [
-    [
-     "1870-05",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "loss",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "near New Orleans",
-     1
-    ]
-   ],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "404"
-   ],
-   "claims": [
-    "404.c4"
-   ],
-   "entries": [
-    {
-     "fid": "404.f1",
-     "article": "404",
-     "published": "1870-05-18",
-     "opponent": "unknown",
-     "date": "1870-05",
-     "date_precision": "month",
-     "place": "near New Orleans",
-     "result": "loss",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "Allen admits the defeat he received ut the hands",
-     "reported_as": "report",
-     "notes": "Opponent not named in this sentence; the context (the New Orleans fight, Mace named as the exception in the challenge) points to Jem Mace.",
-     "opponent_canonical": "unknown"
-    }
-   ]
-  },
-  {
    "id": "mccoole-1870",
    "opponent": "Mike McCoole",
    "auto": false,
@@ -12285,7 +12510,7 @@
    "result": [
     [
      "win",
-     13
+     14
     ],
     [
      "unknown",
@@ -12320,11 +12545,11 @@
    ],
    "rounds": [
     [
-     "14",
-     2
+     "15",
+     3
     ],
     [
-     "15",
+     "14",
      2
     ],
     [
@@ -12339,7 +12564,7 @@
    "duration": [
     [
      "22 minutes",
-     3
+     4
     ],
     [
      "twenty-one minutes",
@@ -12360,12 +12585,12 @@
    ],
    "stakes": [
     [
-     "$1,500 ($1,000 Allen, $500 Gallagher)",
+     "$500 a side",
      3
     ],
     [
-     "$500 a side",
-     2
+     "$1,500 ($1,000 Allen, $500 Gallagher)",
+     3
     ],
     [
      "$1,500 ($1,000 Allen, $600 Gallagher as printed)",
@@ -12401,6 +12626,7 @@
     "465",
     "521",
     "562",
+    "577",
     "643",
     "650",
     "909"
@@ -12697,6 +12923,24 @@
      "opponent_canonical": "Jim Gallagher"
     },
     {
+     "fid": "577.f17",
+     "article": "577",
+     "published": "1876-09-08",
+     "opponent": "Jim Sella",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
+     "rounds": "15",
+     "duration": "22 minutes",
+     "stakes": "$500 a side",
+     "rules": "",
+     "excerpt": "without half trying in fifteen rounds and twenty-two minutes.",
+     "reported_as": "record",
+     "notes": "The challenge sentence is garbled.",
+     "opponent_canonical": "Jim Sella"
+    },
+    {
      "fid": "643.f5",
      "article": "643",
      "published": "1882-01-02",
@@ -12749,64 +12993,6 @@
      "reported_as": "record",
      "notes": "Allen's account: Gallagher, a Western fighter, had been talking, and Allen put up $1,000 against Gallagher's $500.",
      "opponent_canonical": "Jim Gallagher"
-    }
-   ]
-  },
-  {
-   "id": "unknown-1873",
-   "opponent": "unknown",
-   "auto": true,
-   "date": [
-    [
-     "1873",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [
-    [
-     "3",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "6 minutes",
-     1
-    ]
-   ],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "562"
-   ],
-   "claims": [
-    "562.c29"
-   ],
-   "entries": [
-    {
-     "fid": "562.f21",
-     "article": "562",
-     "published": "1876-07-17",
-     "opponent": "unknown",
-     "date": "1873",
-     "date_precision": "year",
-     "place": "",
-     "result": "win",
-     "rounds": "3",
-     "duration": "6 minutes",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "Beat Ben. ‘ee 3 rounds in6 minutes",
-     "reported_as": "recollection",
-     "notes": "Opponent printed as 'Ben.' with the rest of the name unreadable. Month printed as 'oes 18'.",
-     "opponent_canonical": "unknown"
     }
    ]
   },
@@ -13094,6 +13280,7 @@
     "643.c9",
     "650.c4",
     "725.c1",
+    "725.c2",
     "735.c1",
     "736.c1",
     "736.c2",
@@ -14457,11 +14644,11 @@
      4
     ],
     [
-     "1875",
+     "1873",
      1
     ],
     [
-     "1873-10",
+     "1875",
      1
     ]
    ],
@@ -14472,7 +14659,7 @@
     ],
     [
      "win",
-     10
+     11
     ],
     [
      "no contest",
@@ -14512,7 +14699,7 @@
    "rounds": [
     [
      "3",
-     4
+     5
     ],
     [
      "three",
@@ -14522,7 +14709,7 @@
    "duration": [
     [
      "6 minutes",
-     2
+     3
     ],
     [
      "seven minutes",
@@ -14594,6 +14781,7 @@
     "503",
     "519",
     "521",
+    "562",
     "577",
     "580",
     "592",
@@ -15095,6 +15283,24 @@
      "opponent_canonical": "Ben Hogan"
     },
     {
+     "fid": "562.f21",
+     "article": "562",
+     "published": "1876-07-17",
+     "opponent": "unknown",
+     "date": "1873",
+     "date_precision": "year",
+     "place": "",
+     "result": "win",
+     "rounds": "3",
+     "duration": "6 minutes",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "Beat Ben. ‘ee 3 rounds in6 minutes",
+     "reported_as": "recollection",
+     "notes": "Opponent printed as 'Ben.' with the rest of the name unreadable. Month printed as 'oes 18'.",
+     "opponent_canonical": "unknown"
+    },
+    {
      "fid": "577.f20",
      "article": "577",
      "published": "1876-09-08",
@@ -15287,14 +15493,14 @@
     ],
     [
      "1875",
-     4
+     5
     ],
     [
      "1874",
      1
     ],
     [
-     "1877",
+     "1875-07-15",
      1
     ]
    ],
@@ -15383,6 +15589,7 @@
     "516",
     "520",
     "521",
+    "530",
     "533",
     "562",
     "577",
@@ -15412,10 +15619,10 @@
     "521.c4",
     "521.c9",
     "521.c35",
+    "530.c6",
     "533.c3",
     "562.c30",
     "577.c24",
-    "599.c5",
     "599.c6",
     "633.c1"
    ],
@@ -15673,6 +15880,24 @@
      "opponent_canonical": "George Rooke"
     },
     {
+     "fid": "530.f1",
+     "article": "530",
+     "published": "1875-12-26",
+     "opponent": "unknown",
+     "date": "1875",
+     "date_precision": "approx",
+     "place": "",
+     "result": "forfeit",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "at the hands of Rooke and the New York gang",
+     "reported_as": "recollection",
+     "notes": "Forfeit by the opponent: he did not appear on the day, and the stakes were enjoined. The opponent is not named; Rooke and the New York gang are named as the men who did it.",
+     "opponent_canonical": "unknown"
+    },
+    {
      "fid": "533.f1",
      "article": "533",
      "published": "1876-02-23",
@@ -15727,24 +15952,6 @@
      "opponent_canonical": "George Rooke"
     },
     {
-     "fid": "599.f1",
-     "article": "599",
-     "published": "1877-10-07",
-     "opponent": "George Rooke",
-     "date": "1877",
-     "date_precision": "year",
-     "place": "Birmingham, England",
-     "result": "forfeit",
-     "rounds": "",
-     "duration": "",
-     "stakes": "£25 forfeit a side",
-     "rules": "",
-     "excerpt": "and £25 forfeit was put up on each side",
-     "reported_as": "report",
-     "notes": "Forfeit by Allen: he paid his £25 after deciding the backers were working for Rooke.",
-     "opponent_canonical": "George Rooke"
-    },
-    {
      "fid": "599.f2",
      "article": "599",
      "published": "1877-10-07",
@@ -15779,105 +15986,6 @@
      "reported_as": "recollection",
      "notes": "Match did not take place; Rooke never appeared in the ring, so the forfeit is by Rooke. The date is the planned day after 16 May 1875, not a confirmed fight date. The telegram is dated 1835 in print, presumably a misprint for 1875.",
      "opponent_canonical": "George Rooke"
-    }
-   ]
-  },
-  {
-   "id": "unknown-1875",
-   "opponent": "unknown",
-   "auto": true,
-   "date": [
-    [
-     "1875",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "forfeit",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "530"
-   ],
-   "claims": [],
-   "entries": [
-    {
-     "fid": "530.f1",
-     "article": "530",
-     "published": "1875-12-26",
-     "opponent": "unknown",
-     "date": "1875",
-     "date_precision": "approx",
-     "place": "",
-     "result": "forfeit",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "at the hands of Rooke and the New York gang",
-     "reported_as": "recollection",
-     "notes": "Forfeit by the opponent: he did not appear on the day, and the stakes were enjoined. The opponent is not named; Rooke and the New York gang are named as the men who did it.",
-     "opponent_canonical": "unknown"
-    }
-   ]
-  },
-  {
-   "id": "unknown-1876",
-   "opponent": "unknown",
-   "auto": true,
-   "date": [
-    [
-     "1876",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "unknown",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "Kentucky",
-     1
-    ]
-   ],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "111"
-   ],
-   "claims": [
-    "111.c3"
-   ],
-   "entries": [
-    {
-     "fid": "111.f1",
-     "article": "111",
-     "published": "1884-02-21",
-     "opponent": "unknown",
-     "date": "1876",
-     "date_precision": "year",
-     "place": "Kentucky",
-     "result": "unknown",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "was indicted in Chiuexy in 1876 for prize fighting",
-     "reported_as": "recollection",
-     "notes": "Opponent not named here; almost certainly the Joe Goss fight of 1876 (see article 110). Place printed as Chiuexy.",
-     "opponent_canonical": "unknown"
     }
    ]
   },
@@ -15950,7 +16058,7 @@
     ],
     [
      "1876",
-     11
+     12
     ],
     [
      "1876-09",
@@ -15968,7 +16076,7 @@
     ],
     [
      "unknown",
-     26
+     27
     ],
     [
      "win",
@@ -15986,7 +16094,7 @@
    "place": [
     [
      "Kentucky",
-     15
+     16
     ],
     [
      "near Cincinnati",
@@ -16092,6 +16200,7 @@
     "096",
     "109",
     "110",
+    "111",
     "114",
     "148",
     "167",
@@ -16168,6 +16277,7 @@
     "096.c11",
     "109.c3",
     "110.c1",
+    "111.c3",
     "114.c4",
     "114.c5",
     "114.c6",
@@ -16364,6 +16474,24 @@
      "reported_as": "recollection",
      "notes": "Result not given in this article.",
      "opponent_canonical": "Joe Goss"
+    },
+    {
+     "fid": "111.f1",
+     "article": "111",
+     "published": "1884-02-21",
+     "opponent": "unknown",
+     "date": "1876",
+     "date_precision": "year",
+     "place": "Kentucky",
+     "result": "unknown",
+     "rounds": "",
+     "duration": "",
+     "stakes": "",
+     "rules": "",
+     "excerpt": "was indicted in Chiuexy in 1876 for prize fighting",
+     "reported_as": "recollection",
+     "notes": "Opponent not named here; almost certainly the Joe Goss fight of 1876 (see article 110). Place printed as Chiuexy.",
+     "opponent_canonical": "unknown"
     },
     {
      "fid": "114.f1",
@@ -17556,6 +17684,64 @@
    ]
   },
   {
+   "id": "rooke-1877",
+   "opponent": "George Rooke",
+   "auto": false,
+   "date": [
+    [
+     "1877",
+     1
+    ]
+   ],
+   "result": [
+    [
+     "forfeit",
+     1
+    ]
+   ],
+   "place": [
+    [
+     "Birmingham, England",
+     1
+    ]
+   ],
+   "rounds": [],
+   "duration": [],
+   "stakes": [
+    [
+     "£25 forfeit a side",
+     1
+    ]
+   ],
+   "rules": [],
+   "articles": [
+    "599"
+   ],
+   "claims": [
+    "599.c5"
+   ],
+   "entries": [
+    {
+     "fid": "599.f1",
+     "article": "599",
+     "published": "1877-10-07",
+     "opponent": "George Rooke",
+     "date": "1877",
+     "date_precision": "year",
+     "place": "Birmingham, England",
+     "result": "forfeit",
+     "rounds": "",
+     "duration": "",
+     "stakes": "£25 forfeit a side",
+     "rules": "",
+     "excerpt": "and £25 forfeit was put up on each side",
+     "reported_as": "report",
+     "notes": "Forfeit by Allen: he paid his £25 after deciding the backers were working for Rooke.",
+     "opponent_canonical": "George Rooke"
+    }
+   ]
+  },
+  {
    "id": "gilbert-1877",
    "opponent": "Tompkins Gilbert",
    "auto": false,
@@ -18730,72 +18916,9 @@
    ]
   },
   {
-   "id": "bill-richards-1883",
-   "opponent": "Bill Richards",
-   "auto": true,
-   "date": [
-    [
-     "1883-12-31",
-     1
-    ]
-   ],
-   "result": [
-    [
-     "loss",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "Tom Allen's saloon",
-     1
-    ]
-   ],
-   "rounds": [],
-   "duration": [],
-   "stakes": [
-    [
-     "$50 a side",
-     1
-    ]
-   ],
-   "rules": [
-    [
-     "wrestling",
-     1
-    ]
-   ],
-   "articles": [
-    "108"
-   ],
-   "claims": [
-    "108.c1"
-   ],
-   "entries": [
-    {
-     "fid": "108.f1",
-     "article": "108",
-     "published": "1884-01-01",
-     "opponent": "Capt. William Richards",
-     "date": "1883-12-31",
-     "date_precision": "day",
-     "place": "Tom Allen's saloon",
-     "result": "loss",
-     "rounds": "",
-     "duration": "",
-     "stakes": "$50 a side",
-     "rules": "wrestling",
-     "excerpt": "favor of Richarads,who threw his antagonist twice",
-     "reported_as": "report",
-     "notes": "Impromptu wrestling match, not a boxing bout. Printed weights: Allen 245 lb, Richards 160 lb.",
-     "opponent_canonical": "Bill Richards"
-    }
-   ]
-  },
-  {
    "id": "dan-daly-1888",
    "opponent": "Dan Daly",
-   "auto": true,
+   "auto": false,
    "date": [
     [
      "1888-06-17",
@@ -18856,214 +18979,36 @@
    ]
   },
   {
-   "id": "waggoner-clarke-wight-young-gould-and-bingey-rose-undated",
-   "opponent": "Waggoner, Clarke, Wight, Young Gould and Bingey Rose",
-   "auto": true,
+   "id": "india-offhand",
+   "opponent": "Unnamed (off-hand matches in India)",
+   "auto": false,
    "date": [],
    "result": [
     [
      "win",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [
-    [
-     "10",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "29 minutes",
-     1
-    ]
-   ],
-   "stakes": [
-    [
-     "£25 a side at 10 stone",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "007"
-   ],
-   "claims": [],
-   "entries": [
-    {
-     "fid": "007.f2",
-     "article": "007",
-     "published": "1869-01-13",
-     "opponent": "Waggoner, Clarke, Wight, Young Gould and Bingey Rose",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "win",
-     "rounds": "10",
-     "duration": "29 minutes",
-     "stakes": "£25 a side at 10 stone",
-     "rules": "",
-     "excerpt": "He beat Waggoner, Clarke, Wight, Young Gouid aod Bingey Roee, for £25 a sCo. at 10 stone, in ten rounds, i» 29 minutes.",
-     "reported_as": "record",
-     "notes": "The text names five men together; it does not say whether these were one bout or several.",
-     "opponent_canonical": "Waggoner, Clarke, Wight, Young Gould and Bingey Rose"
-    }
-   ]
-  },
-  {
-   "id": "unknown-undated",
-   "opponent": "unknown",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "win",
-     3
-    ],
-    [
-     "unknown",
      2
-    ],
-    [
-     "loss",
-     1
-    ],
-    [
-     "draw",
-     1
     ]
    ],
    "place": [
     [
      "India",
      2
-    ],
-    [
-     "near New Orleans",
-     1
-    ],
-    [
-     "England",
-     1
-    ],
-    [
-     "America",
-     1
     ]
    ],
-   "rounds": [
-    [
-     "9",
-     1
-    ],
-    [
-     "10",
-     1
-    ],
-    [
-     "thirty-four",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "22 minutes",
-     1
-    ],
-    [
-     "14 minutes",
-     1
-    ]
-   ],
+   "rounds": [],
+   "duration": [],
    "stakes": [
     [
      "ten shillings",
      2
-    ],
-    [
-     "25 pounds a side",
-     1
-    ],
-    [
-     "£100 a side",
-     1
-    ],
-    [
-     "$5,000",
-     1
     ]
    ],
    "rules": [],
    "articles": [
-    "035",
-    "084",
-    "148",
-    "264",
-    "291",
-    "318"
+    "264"
    ],
-   "claims": [
-    "035.c3",
-    "148.c19",
-    "291.c21",
-    "318.c3"
-   ],
+   "claims": [],
    "entries": [
-    {
-     "fid": "035.f1",
-     "article": "035",
-     "published": "1870-05-18",
-     "opponent": "unknown",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "near New Orleans",
-     "result": "loss",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "admits the aefeat he received at the hancs of antagonist pear New Orleans",
-     "reported_as": "report",
-     "notes": "Opponent not named in the text; the hint's identification with Mace is not stated here.",
-     "opponent_canonical": "unknown"
-    },
-    {
-     "fid": "084.f7",
-     "article": "084",
-     "published": "1876-09-08",
-     "opponent": "unknown",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "England",
-     "result": "win",
-     "rounds": "10",
-     "duration": "22 minutes",
-     "stakes": "25 pounds a side",
-     "rules": "",
-     "excerpt": "his colors to Alien for £25 a side im ten rounds",
-     "reported_as": "record",
-     "notes": "Opponent name garbled in the OCR ('Sse'); Allen won.",
-     "opponent_canonical": "unknown"
-    },
-    {
-     "fid": "148.f11",
-     "article": "148",
-     "published": "1892-09-18",
-     "opponent": "unknown",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "unknown",
-     "rounds": "thirty-four",
-     "duration": "",
-     "stakes": "£100 a side",
-     "rules": "",
-     "excerpt": "Thirty-four rounds. A ae aot fet ae",
-     "reported_as": "record",
-     "notes": "Opponent, date and result unreadable in OCR. The hint's Joe Goss 1867 is not in the text.",
-     "opponent_canonical": "unknown"
-    },
     {
      "fid": "264.f2",
      "article": "264",
@@ -19099,42 +19044,87 @@
      "reported_as": "recollection",
      "notes": "Second of the two off-hand matches; opponent not named.",
      "opponent_canonical": "unknown"
-    },
+    }
+   ]
+  },
+  {
+   "id": "wright-undated",
+   "opponent": "Wright",
+   "auto": true,
+   "date": [],
+   "result": [
+    [
+     "win",
+     2
+    ]
+   ],
+   "place": [],
+   "rounds": [
+    [
+     "10",
+     1
+    ]
+   ],
+   "duration": [
+    [
+     "29 minutes",
+     1
+    ]
+   ],
+   "stakes": [
+    [
+     "£25 a side at 10 stone",
+     1
+    ],
+    [
+     "£25 each",
+     1
+    ]
+   ],
+   "rules": [],
+   "articles": [
+    "007",
+    "465"
+   ],
+   "claims": [
+    "465.c5"
+   ],
+   "entries": [
     {
-     "fid": "291.f13",
-     "article": "291",
-     "published": "1875-03-16",
-     "opponent": "unknown",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "America",
-     "result": "draw",
-     "rounds": "9",
-     "duration": "14 minutes",
-     "stakes": "$5,000",
-     "rules": "",
-     "excerpt": "a draw, for $5,000, lasting 14 minutes, 9 rounds.",
-     "reported_as": "record",
-     "notes": "Opponent printed 'Fought e MoeGoo! le' and cannot be read; may be McCoole.",
-     "opponent_canonical": "unknown"
-    },
-    {
-     "fid": "318.f1",
-     "article": "318",
-     "published": "1869-05-26",
-     "opponent": "unknown",
+     "fid": "007.f2-3",
+     "article": "007",
+     "published": "1869-01-13",
+     "opponent": "Wight",
      "date": "",
      "date_precision": "unknown",
      "place": "",
-     "result": "unknown",
+     "result": "win",
+     "rounds": "10",
+     "duration": "29 minutes",
+     "stakes": "£25 a side at 10 stone",
+     "rules": "",
+     "excerpt": "He beat Waggoner, Clarke, Wight, Young Gouid aod Bingey Roee, for £25 a sCo. at 10 stone, in ten rounds, i» 29 minutes.",
+     "reported_as": "record",
+     "notes": "The text names five men together; it does not say whether these were one bout or several. (split from 007.f2)",
+     "opponent_canonical": "Wright"
+    },
+    {
+     "fid": "465.f3",
+     "article": "465",
+     "published": "1873-09-23",
+     "opponent": "Wright",
+     "date": "",
+     "date_precision": "unknown",
+     "place": "",
+     "result": "win",
      "rounds": "",
      "duration": "",
-     "stakes": "",
+     "stakes": "£25 each",
      "rules": "",
-     "excerpt": "is rapidly approaching the splenaid physical condition whien he deems it",
-     "reported_as": "report",
-     "notes": "Opponent not named in this article. Printed as a reprint of the Cincinnati Enquirer of 24 May 1869, so 'yesterday' is 1869-05-23.",
-     "opponent_canonical": "unknown"
+     "excerpt": "Rose, Clark, Wright, Wagner, Young and Gould",
+     "reported_as": "record",
+     "notes": "Early bout at ten stone; part of a list of early wins.",
+     "opponent_canonical": "Wright"
     }
    ]
   },
@@ -19187,69 +19177,6 @@
    ]
   },
   {
-   "id": "morris-undated",
-   "opponent": "Morris",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "England",
-     1
-    ]
-   ],
-   "rounds": [
-    [
-     "22",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "50 minutes",
-     1
-    ]
-   ],
-   "stakes": [
-    [
-     "10 pounds a side",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "084"
-   ],
-   "claims": [
-    "084.c16"
-   ],
-   "entries": [
-    {
-     "fid": "084.f3",
-     "article": "084",
-     "published": "1876-09-08",
-     "opponent": "Morris",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "England",
-     "result": "win",
-     "rounds": "22",
-     "duration": "50 minutes",
-     "stakes": "10 pounds a side",
-     "rules": "",
-     "excerpt": "He got the best of Morris in twen ty-two rounds and fifty minutes.",
-     "reported_as": "record",
-     "notes": "Printed as 'Mor Conner' at first mention, 'Morris' after.",
-     "opponent_canonical": "Morris"
-    }
-   ]
-  },
-  {
    "id": "jones-undated",
    "opponent": "Jones",
    "auto": true,
@@ -19289,473 +19216,6 @@
      "reported_as": "recollection",
      "notes": "Listed in passing in a 1877 retrospective; no date, place or details given.",
      "opponent_canonical": "Jones"
-    }
-   ]
-  },
-  {
-   "id": "bob-sails-undated",
-   "opponent": "Bob Sails",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "loss",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "England",
-     1
-    ]
-   ],
-   "rounds": [],
-   "duration": [
-    [
-     "unknown (printed '? hours and 40 minutes')",
-     1
-    ]
-   ],
-   "stakes": [
-    [
-     "£50 a side",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "291"
-   ],
-   "claims": [
-    "291.c14"
-   ],
-   "entries": [
-    {
-     "fid": "291.f6",
-     "article": "291",
-     "published": "1875-03-16",
-     "opponent": "Bob Sails",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "England",
-     "result": "loss",
-     "rounds": "",
-     "duration": "unknown (printed '? hours and 40 minutes')",
-     "stakes": "£50 a side",
-     "rules": "",
-     "excerpt": "Beaten by Bob Sails a colored man, of Fulton Market,",
-     "reported_as": "record",
-     "notes": "The 'Fulton Market' reference is odd for an English bout; the line is badly garbled.",
-     "opponent_canonical": "Bob Sails"
-    }
-   ]
-  },
-  {
-   "id": "white-clark-undated",
-   "opponent": "White Clark",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "unknown",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "England",
-     1
-    ]
-   ],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "303"
-   ],
-   "claims": [
-    "303.c6"
-   ],
-   "entries": [
-    {
-     "fid": "303.f3",
-     "article": "303",
-     "published": "1869-01-13",
-     "opponent": "White Clark",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "England",
-     "result": "unknown",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "His principal battles were with Waggoner, White Clark, Tony Gould, Bingey Rose, J. Parkinson, P. Price, George Jils [?], Joe Goss and Bob Smith—the latter a colored man, who won the fight.",
-     "reported_as": "record",
-     "notes": "Result not given; the paper says Allen won most of these.",
-     "opponent_canonical": "White Clark"
-    }
-   ]
-  },
-  {
-   "id": "tony-gould-undated",
-   "opponent": "Tony Gould",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "unknown",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "England",
-     1
-    ]
-   ],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "303"
-   ],
-   "claims": [
-    "303.c7"
-   ],
-   "entries": [
-    {
-     "fid": "303.f4",
-     "article": "303",
-     "published": "1869-01-13",
-     "opponent": "Tony Gould",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "England",
-     "result": "unknown",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "His principal battles were with Waggoner, White Clark, Tony Gould, Bingey Rose, J. Parkinson, P. Price, George Jils [?], Joe Goss and Bob Smith—the latter a colored man, who won the fight.",
-     "reported_as": "record",
-     "notes": "Result not given; the paper says Allen won most of these.",
-     "opponent_canonical": "Tony Gould"
-    }
-   ]
-  },
-  {
-   "id": "clark-undated",
-   "opponent": "Clark",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [
-    [
-     "£25 each",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "465"
-   ],
-   "claims": [
-    "465.c4"
-   ],
-   "entries": [
-    {
-     "fid": "465.f2",
-     "article": "465",
-     "published": "1873-09-23",
-     "opponent": "Clark",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "win",
-     "rounds": "",
-     "duration": "",
-     "stakes": "£25 each",
-     "rules": "",
-     "excerpt": "Rose, Clark, Wright, Wagner, Young and Gould",
-     "reported_as": "record",
-     "notes": "Early bout at ten stone; part of a list of early wins.",
-     "opponent_canonical": "Clark"
-    }
-   ]
-  },
-  {
-   "id": "wright-undated",
-   "opponent": "Wright",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [
-    [
-     "£25 each",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "465"
-   ],
-   "claims": [
-    "465.c5"
-   ],
-   "entries": [
-    {
-     "fid": "465.f3",
-     "article": "465",
-     "published": "1873-09-23",
-     "opponent": "Wright",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "win",
-     "rounds": "",
-     "duration": "",
-     "stakes": "£25 each",
-     "rules": "",
-     "excerpt": "Rose, Clark, Wright, Wagner, Young and Gould",
-     "reported_as": "record",
-     "notes": "Early bout at ten stone; part of a list of early wins.",
-     "opponent_canonical": "Wright"
-    }
-   ]
-  },
-  {
-   "id": "john-young-undated",
-   "opponent": "John Young",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [
-    [
-     "£25 each",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "465"
-   ],
-   "claims": [
-    "465.c7"
-   ],
-   "entries": [
-    {
-     "fid": "465.f5",
-     "article": "465",
-     "published": "1873-09-23",
-     "opponent": "Young",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "win",
-     "rounds": "",
-     "duration": "",
-     "stakes": "£25 each",
-     "rules": "",
-     "excerpt": "Rose, Clark, Wright, Wagner, Young and Gould",
-     "reported_as": "record",
-     "notes": "Early bout at ten stone; part of a list of early wins.",
-     "opponent_canonical": "John Young"
-    }
-   ]
-  },
-  {
-   "id": "george-nes-undated",
-   "opponent": "George Nes",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [
-    [
-     "England",
-     1
-    ]
-   ],
-   "rounds": [
-    [
-     "17",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "1 hour 2 minutes",
-     1
-    ]
-   ],
-   "stakes": [
-    [
-     "£25 a side",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "521"
-   ],
-   "claims": [
-    "521.c24"
-   ],
-   "entries": [
-    {
-     "fid": "521.f10",
-     "article": "521",
-     "published": "1875-06-20",
-     "opponent": "George Nes",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "England",
-     "result": "win",
-     "rounds": "17",
-     "duration": "1 hour 2 minutes",
-     "stakes": "£25 a side",
-     "rules": "",
-     "excerpt": "Beat Gcoorge Nes, June 13, 125, £25 a side; 1",
-     "reported_as": "record",
-     "notes": "Year printed as '125' and left blank.",
-     "opponent_canonical": "George Nes"
-    }
-   ]
-  },
-  {
-   "id": "jim-sella-undated",
-   "opponent": "Jim Sella",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "win",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [
-    [
-     "15",
-     1
-    ]
-   ],
-   "duration": [
-    [
-     "22 minutes",
-     1
-    ]
-   ],
-   "stakes": [
-    [
-     "$500 a side",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "577"
-   ],
-   "claims": [
-    "577.c20"
-   ],
-   "entries": [
-    {
-     "fid": "577.f17",
-     "article": "577",
-     "published": "1876-09-08",
-     "opponent": "Jim Sella",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "win",
-     "rounds": "15",
-     "duration": "22 minutes",
-     "stakes": "$500 a side",
-     "rules": "",
-     "excerpt": "without half trying in fifteen rounds and twenty-two minutes.",
-     "reported_as": "record",
-     "notes": "The challenge sentence is garbled.",
-     "opponent_canonical": "Jim Sella"
-    }
-   ]
-  },
-  {
-   "id": "jack-wned-undated",
-   "opponent": "Jack Wned",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "unknown",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [
-    [
-     "5 pounds a side",
-     1
-    ]
-   ],
-   "rules": [],
-   "articles": [
-    "577"
-   ],
-   "claims": [
-    "577.c29"
-   ],
-   "entries": [
-    {
-     "fid": "577.f22",
-     "article": "577",
-     "published": "1876-09-08",
-     "opponent": "Jack Wned",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "unknown",
-     "rounds": "",
-     "duration": "",
-     "stakes": "5 pounds a side",
-     "rules": "",
-     "excerpt": "tor £5aside. The result was satisfactory Allen, so he next tacklea",
-     "reported_as": "recollection",
-     "notes": "Name garbled in the text. The result is not clearly stated; the record reads 'satisfactory Allen'.",
-     "opponent_canonical": "Jack Wned"
     }
    ]
   },
@@ -19804,92 +19264,6 @@
      "reported_as": "report",
      "notes": "Only a planned prize fight with Allen is mentioned; the outcome is not given. The sentence is garbled in OCR. The hint's 1871 date is not in the text.",
      "opponent_canonical": "Dublin Tricks"
-    }
-   ]
-  },
-  {
-   "id": "fred-watkins-undated",
-   "opponent": "Fred Watkins",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "unknown",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "678"
-   ],
-   "claims": [
-    "678.c1"
-   ],
-   "entries": [
-    {
-     "fid": "678.f1",
-     "article": "678",
-     "published": "1882-12-30",
-     "opponent": "Fred Watkins",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "unknown",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "TOM ALLEN and Fred Watkins were weighed yesterday minus their heavy clothing.",
-     "reported_as": "report",
-     "notes": "Weigh-in only. The match is not named, dated or reported as fought in the text.",
-     "opponent_canonical": "Fred Watkins"
-    }
-   ]
-  },
-  {
-   "id": "joe-coburn-undated",
-   "opponent": "Joe Coburn",
-   "auto": true,
-   "date": [],
-   "result": [
-    [
-     "unknown",
-     1
-    ]
-   ],
-   "place": [],
-   "rounds": [],
-   "duration": [],
-   "stakes": [],
-   "rules": [],
-   "articles": [
-    "725"
-   ],
-   "claims": [
-    "725.c2"
-   ],
-   "entries": [
-    {
-     "fid": "725.f2",
-     "article": "725",
-     "published": "1884-12-06",
-     "opponent": "Coburn",
-     "date": "",
-     "date_precision": "unknown",
-     "place": "",
-     "result": "unknown",
-     "rounds": "",
-     "duration": "",
-     "stakes": "",
-     "rules": "",
-     "excerpt": "wasn’t ex-\nactiy knocked out by. Coburn, but he was dis-",
-     "reported_as": "recollection",
-     "notes": "Outcome garbled ('dis-' ...). Allen then fled to Birmingham, England, and Coburn went to prison.",
-     "opponent_canonical": "Joe Coburn"
     }
    ]
   },
@@ -20315,38 +19689,128 @@
    ]
   }
  ],
+ "dropped": [
+  {
+   "fid": "084.f7",
+   "article": "084",
+   "published": "1876-09-08",
+   "opponent": "unknown",
+   "date": "",
+   "date_precision": "unknown",
+   "place": "England",
+   "result": "win",
+   "rounds": "10",
+   "duration": "22 minutes",
+   "stakes": "25 pounds a side",
+   "rules": "",
+   "excerpt": "his colors to Alien for £25 a side im ten rounds",
+   "reported_as": "record",
+   "notes": "Opponent name garbled in the OCR ('Sse'); Allen won.",
+   "opponent_canonical": "unknown",
+   "why": "Opponent unreadable (\"Sse\"); a £25, ten-round win that cannot be placed"
+  },
+  {
+   "fid": "108.f1",
+   "article": "108",
+   "published": "1884-01-01",
+   "opponent": "Capt. William Richards",
+   "date": "1883-12-31",
+   "date_precision": "day",
+   "place": "Tom Allen's saloon",
+   "result": "loss",
+   "rounds": "",
+   "duration": "",
+   "stakes": "$50 a side",
+   "rules": "wrestling",
+   "excerpt": "favor of Richarads,who threw his antagonist twice",
+   "reported_as": "report",
+   "notes": "Impromptu wrestling match, not a boxing bout. Printed weights: Allen 245 lb, Richards 160 lb.",
+   "opponent_canonical": "Bill Richards",
+   "why": "Impromptu wrestling match in his saloon, not a fight"
+  },
+  {
+   "fid": "678.f1",
+   "article": "678",
+   "published": "1882-12-30",
+   "opponent": "Fred Watkins",
+   "date": "",
+   "date_precision": "unknown",
+   "place": "",
+   "result": "unknown",
+   "rounds": "",
+   "duration": "",
+   "stakes": "",
+   "rules": "",
+   "excerpt": "TOM ALLEN and Fred Watkins were weighed yesterday minus their heavy clothing.",
+   "reported_as": "report",
+   "notes": "Weigh-in only. The match is not named, dated or reported as fought in the text.",
+   "opponent_canonical": "Fred Watkins",
+   "why": "Weigh-in noted in a sports column; no match is named"
+  },
+  {
+   "fid": "725.f2",
+   "article": "725",
+   "published": "1884-12-06",
+   "opponent": "Coburn",
+   "date": "",
+   "date_precision": "unknown",
+   "place": "",
+   "result": "unknown",
+   "rounds": "",
+   "duration": "",
+   "stakes": "",
+   "rules": "",
+   "excerpt": "wasn’t ex-\nactiy knocked out by. Coburn, but he was dis-",
+   "reported_as": "recollection",
+   "notes": "Outcome garbled ('dis-' ...). Allen then fled to Birmingham, England, and Coburn went to prison.",
+   "opponent_canonical": "Joe Coburn",
+   "why": "Not a bout: says he was disgraced, not beaten, by Coburn"
+  }
+ ],
  "unattached_fight_claims": [
-  "007.c11",
+  "007.c15",
+  "084.c16",
   "084.c20",
   "087.c5",
   "090.c6",
+  "108.c1",
+  "148.c19",
   "180.c13",
   "240.c4",
   "245.c10",
   "252.c8",
   "264.c17",
   "264.c18",
-  "266.c11",
   "276.c9",
+  "291.c14",
+  "291.c21",
+  "303.c6",
+  "303.c7",
   "303.c10",
   "348.c4",
   "349.c3",
   "349.c5",
   "352.c13",
   "399.c5",
+  "465.c7",
   "495.c1",
   "514.c9",
   "517.c3",
   "521.c5",
   "521.c6",
-  "530.c6",
+  "521.c24",
   "562.c13",
+  "562.c23",
+  "562.c29",
   "577.c1",
   "577.c3",
   "577.c4",
   "577.c7",
   "577.c9",
+  "577.c20",
+  "577.c29",
   "659.c8",
+  "678.c1",
   "726.c4",
   "727.c1",
   "973.c1"

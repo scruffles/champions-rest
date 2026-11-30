@@ -38,6 +38,7 @@ export const fights = [
   "opponent": "Morris Connor",
   "result": "win",
   "articles": [
+   "084",
    "148",
    "203",
    "291",
@@ -72,12 +73,13 @@ export const fights = [
    "354",
    "521",
    "562",
+   "577",
    "909"
   ],
   "location": "England",
   "rounds": "8 or 10",
   "time": "40 minutes",
-  "stakes": "£5 a side",
+  "stakes": "£5 a side or 5 pounds a side",
   "details": [
    "dates given: 1860-04-20, 1861, 1862"
   ]
@@ -88,13 +90,16 @@ export const fights = [
   "opponent": "Waggoner",
   "result": "win",
   "articles": [
+   "007",
    "234",
    "266",
    "303",
    "465"
   ],
   "location": "Birmingham, England or England",
-  "stakes": "$25 side bet or $25 (£5) a side",
+  "rounds": "10",
+  "time": "29 minutes",
+  "stakes": "£25 a side at 10 stone or $25 side bet",
   "disputed": [
    {
     "result": "loss",
@@ -110,11 +115,13 @@ export const fights = [
   "opponent": "Jack Gould",
   "result": "win",
   "articles": [
+   "007",
    "084",
    "148",
    "203",
    "234",
    "266",
+   "303",
    "307",
    "352",
    "354",
@@ -186,12 +193,15 @@ export const fights = [
   "opponent": "Clark",
   "result": "win",
   "articles": [
-   "307"
+   "007",
+   "303",
+   "307",
+   "465"
   ],
-  "location": "Birmingham district",
-  "rounds": "20",
-  "time": "30 minutes",
-  "questionable": true
+  "location": "England or Birmingham district",
+  "rounds": "10 or 20",
+  "time": "29 minutes or 30 minutes",
+  "stakes": "£25 a side at 10 stone or £25 each"
  },
  {
   "id": "rose-1864",
@@ -199,6 +209,7 @@ export const fights = [
   "opponent": "Bingy Rose",
   "result": "win",
   "articles": [
+   "007",
    "148",
    "203",
    "234",
@@ -216,7 +227,7 @@ export const fights = [
   ],
   "location": "England",
   "rounds": "10",
-  "time": "20 minutes",
+  "time": "20 minutes or 29 minutes",
   "stakes": "£25 a side",
   "details": [
    "dates given: 1861-01-20, 1862, 1864, 1864-01, 1864-01-24, 1864-01-28"
@@ -235,6 +246,7 @@ export const fights = [
    "234",
    "264",
    "266",
+   "291",
    "303",
    "307",
    "352",
@@ -330,6 +342,7 @@ export const fights = [
   "opponent": "George Iles",
   "result": "win",
   "articles": [
+   "007",
    "084",
    "148",
    "203",
@@ -342,16 +355,17 @@ export const fights = [
    "354",
    "465",
    "517",
+   "521",
    "562",
    "577",
    "909"
   ],
   "location": "England",
   "rounds": "17 or 15",
-  "time": "52 minutes",
+  "time": "52 minutes or 1 hour 2 minutes",
   "stakes": "£25 a side or 100 pounds a side",
   "details": [
-   "dates given: 1865, 1866, 1866-06-12, 1866-06-13, 1867-03-05"
+   "dates given: 1865, 1866, 1866-06-12, 1866-06-13, 1867-03-05, 1868-06-13"
   ]
  },
  {
@@ -364,6 +378,8 @@ export const fights = [
    "057",
    "082",
    "084",
+   "148",
+   "180",
    "194",
    "195",
    "196",
@@ -412,26 +428,16 @@ export const fights = [
   ]
  },
  {
-  "id": "unknown-1867",
-  "date": "1867-03",
-  "opponent": "unknown",
-  "result": "draw",
-  "articles": [
-   "180"
-  ],
-  "questionable": true
- },
- {
   "id": "bill-thorne-1867",
   "date": "1867",
   "opponent": "Bill Thorne",
   "result": "canceled",
   "articles": [
-   "234"
+   "234",
+   "266"
   ],
-  "stakes": "$250 deposit",
-  "plannedOnly": true,
-  "questionable": true
+  "stakes": "$250 deposit or $250 (£50) each",
+  "plannedOnly": true
  },
  {
   "id": "mike-cocklin-1867",
@@ -439,11 +445,11 @@ export const fights = [
   "opponent": "Mike Cocklin",
   "result": "canceled",
   "articles": [
-   "234"
+   "234",
+   "266"
   ],
-  "stakes": "$250 deposit",
-  "plannedOnly": true,
-  "questionable": true
+  "stakes": "$250 deposit or $250 (£50) each",
+  "plannedOnly": true
  },
  {
   "id": "peter-millard-1867",
@@ -451,23 +457,11 @@ export const fights = [
   "opponent": "Peter Millard",
   "result": "canceled",
   "articles": [
-   "234"
-  ],
-  "stakes": "$250 deposit",
-  "plannedOnly": true,
-  "questionable": true
- },
- {
-  "id": "bill-thorpe-peter-millard-and-mike-cocklin-1867",
-  "date": "1867",
-  "opponent": "Bill Thorpe, Peter Millard and Mike Cocklin",
-  "result": "canceled",
-  "articles": [
+   "234",
    "266"
   ],
-  "stakes": "$250 (£50) each",
-  "plannedOnly": true,
-  "questionable": true
+  "stakes": "$250 deposit or $250 (£50) each",
+  "plannedOnly": true
  },
  {
   "id": "mccoole-1868",
@@ -493,19 +487,6 @@ export const fights = [
    "dates given: 1867, 1868-03-17"
   ],
   "plannedOnly": false
- },
- {
-  "id": "geo-tex-1868",
-  "date": "1868-06-13",
-  "opponent": "Geo Tex",
-  "result": "win",
-  "articles": [
-   "007"
-  ],
-  "rounds": "17",
-  "time": "62 minutes",
-  "stakes": "£25 a side, catch weight",
-  "questionable": true
  },
  {
   "id": "002",
@@ -664,9 +645,11 @@ export const fights = [
    "273",
    "274",
    "281",
+   "291",
    "315",
    "316",
    "317",
+   "318",
    "319",
    "321",
    "322",
@@ -691,6 +674,7 @@ export const fights = [
    "465",
    "521",
    "536",
+   "562",
    "577",
    "620",
    "637",
@@ -703,7 +687,7 @@ export const fights = [
   ],
   "location": "Foster's Island or near St. Louis",
   "rounds": "9",
-  "time": "less than a quarter of an hour or 14 minutes",
+  "time": "14 minutes or less than a quarter of an hour",
   "stakes": "$1,000 a side or $1,000 a side (printed as 61,000) and the excursion money",
   "rules": "prize ring",
   "disputed": [
@@ -724,8 +708,10 @@ export const fights = [
      "148",
      "203",
      "245",
+     "291",
      "465",
      "521",
+     "562",
      "577",
      "909"
     ]
@@ -741,19 +727,6 @@ export const fights = [
   "details": [
    "dates given: 1869, 1869-05-15, 1869-06, 1869-06-15, 1869-07-15, 1870"
   ]
- },
- {
-  "id": "unknown-1869",
-  "date": "1869-06-15",
-  "opponent": "unknown",
-  "result": "draw",
-  "articles": [
-   "562"
-  ],
-  "rounds": "7",
-  "time": "14 minutes",
-  "stakes": "$1,000 a side",
-  "questionable": true
  },
  {
   "id": "004",
@@ -885,6 +858,7 @@ export const fights = [
    "030",
    "033",
    "034",
+   "035",
    "042",
    "049",
    "050",
@@ -925,6 +899,7 @@ export const fights = [
    "399",
    "400",
    "401",
+   "404",
    "405",
    "427",
    "429",
@@ -954,7 +929,7 @@ export const fights = [
    "971",
    "995"
   ],
-  "location": "near New Orleans or New Orleans",
+  "location": "near New Orleans",
   "rounds": "10",
   "time": "44 minutes or fifty minutes",
   "stakes": "$5,000 a side",
@@ -972,17 +947,6 @@ export const fights = [
   "details": [
    "dates given: 1869, 1870, 1870-05, 1870-05-10, 1871, 1876-05-20"
   ]
- },
- {
-  "id": "unknown-1870",
-  "date": "1870-05",
-  "opponent": "unknown",
-  "result": "loss",
-  "articles": [
-   "404"
-  ],
-  "location": "near New Orleans",
-  "questionable": true
  },
  {
   "id": "mccoole-1870",
@@ -1041,6 +1005,7 @@ export const fights = [
    "465",
    "521",
    "562",
+   "577",
    "643",
    "650",
    "909"
@@ -1061,18 +1026,6 @@ export const fights = [
   "details": [
    "dates given: 1869-11-05, 1870-11, 1870-11-01, 1870-11-05, 1870-11-07, 1870-11-08, 1870-11-10"
   ]
- },
- {
-  "id": "unknown-1873",
-  "date": "1873",
-  "opponent": "unknown",
-  "result": "win",
-  "articles": [
-   "562"
-  ],
-  "rounds": "3",
-  "time": "6 minutes",
-  "questionable": true
  },
  {
   "id": "008",
@@ -1201,6 +1154,7 @@ export const fights = [
    "503",
    "519",
    "521",
+   "562",
    "577",
    "580",
    "592",
@@ -1214,7 +1168,7 @@ export const fights = [
   ],
   "location": "Omaha or East St. Louis, Illinois",
   "rounds": "3",
-  "time": "about sixteen minutes (printed as 'six-eeniminutes') or 6 minutes",
+  "time": "6 minutes or about sixteen minutes (printed as 'six-eeniminutes')",
   "stakes": "$2,000 purse ($1,000 a side) or $500 a side extra, put up after the Continental fiasco",
   "rules": "new rules",
   "disputed": [
@@ -1226,6 +1180,7 @@ export const fights = [
      "203",
      "235",
      "521",
+     "562",
      "577",
      "618",
      "640",
@@ -1250,7 +1205,7 @@ export const fights = [
    }
   ],
   "details": [
-   "dates given: 1873-10, 1873-10-20, 1873-10-28, 1873-11, 1873-11-18, 1875, 1875-06"
+   "dates given: 1873, 1873-10, 1873-10-20, 1873-10-28, 1873-11, 1873-11-18, 1875, 1875-06"
   ],
   "plannedOnly": false
  },
@@ -1274,6 +1229,7 @@ export const fights = [
    "516",
    "520",
    "521",
+   "530",
    "533",
    "562",
    "577",
@@ -1300,31 +1256,9 @@ export const fights = [
    }
   ],
   "details": [
-   "dates given: 1874, 1875, 1875-05-17, 1875-06, 1875-06-17, 1875-07-15, 1877"
+   "dates given: 1874, 1875, 1875-05-17, 1875-06, 1875-06-17, 1875-07-15"
   ],
   "plannedOnly": true
- },
- {
-  "id": "unknown-1875",
-  "date": "1875",
-  "opponent": "unknown",
-  "result": "canceled",
-  "articles": [
-   "530"
-  ],
-  "plannedOnly": true,
-  "questionable": true
- },
- {
-  "id": "unknown-1876",
-  "date": "1876",
-  "opponent": "unknown",
-  "result": "?",
-  "articles": [
-   "111"
-  ],
-  "location": "Kentucky",
-  "questionable": true
  },
  {
   "id": "johnny-dyer-1876",
@@ -1351,6 +1285,7 @@ export const fights = [
    "096",
    "109",
    "110",
+   "111",
    "114",
    "148",
    "167",
@@ -1448,6 +1383,18 @@ export const fights = [
   "details": [
    "dates given: 1876, 1876-05-07, 1876-09, 1876-09-07, 1876-09-10, 1876-11-15, 1878"
   ]
+ },
+ {
+  "id": "rooke-1877",
+  "date": "1877",
+  "opponent": "George Rooke",
+  "result": "canceled",
+  "articles": [
+   "599"
+  ],
+  "location": "Birmingham, England",
+  "stakes": "£25 forfeit a side",
+  "plannedOnly": true
  },
  {
   "id": "10",
@@ -1567,19 +1514,6 @@ export const fights = [
   "plannedOnly": true
  },
  {
-  "id": "bill-richards-1883",
-  "date": "1883-12-31",
-  "opponent": "Bill Richards",
-  "result": "loss",
-  "articles": [
-   "108"
-  ],
-  "location": "Tom Allen's saloon",
-  "stakes": "$50 a side",
-  "rules": "wrestling",
-  "questionable": true
- },
- {
   "id": "dan-daly-1888",
   "date": "1888-06-17",
   "opponent": "Dan Daly",
@@ -1589,53 +1523,30 @@ export const fights = [
   ],
   "location": "Seventh street between Market and Chestnut streets",
   "rounds": "1",
-  "rules": "street fight (rules barred)",
+  "rules": "street fight (rules barred)"
+ },
+ {
+  "id": "india-offhand",
+  "opponent": "Unnamed (off-hand matches in India)",
+  "result": "win",
+  "articles": [
+   "264"
+  ],
+  "location": "India",
+  "stakes": "ten shillings",
   "questionable": true
  },
  {
-  "id": "waggoner-clarke-wight-young-gould-and-bingey-rose-undated",
-  "opponent": "Waggoner, Clarke, Wight, Young Gould and Bingey Rose",
+  "id": "wright-undated",
+  "opponent": "Wright",
   "result": "win",
   "articles": [
-   "007"
+   "007",
+   "465"
   ],
   "rounds": "10",
   "time": "29 minutes",
-  "stakes": "£25 a side at 10 stone",
-  "questionable": true
- },
- {
-  "id": "unknown-undated",
-  "opponent": "unknown",
-  "result": "loss",
-  "articles": [
-   "035",
-   "084",
-   "148",
-   "264",
-   "291",
-   "318"
-  ],
-  "location": "near New Orleans or India",
-  "rounds": "9 or 10",
-  "time": "22 minutes or 14 minutes",
-  "stakes": "ten shillings or 25 pounds a side",
-  "disputed": [
-   {
-    "result": "win",
-    "articles": [
-     "084",
-     "264"
-    ]
-   },
-   {
-    "result": "draw",
-    "articles": [
-     "291"
-    ]
-   }
-  ],
-  "questionable": true
+  "stakes": "£25 a side at 10 stone or £25 each"
  },
  {
   "id": "john-dwyer-undated",
@@ -1648,122 +1559,12 @@ export const fights = [
   "questionable": true
  },
  {
-  "id": "morris-undated",
-  "opponent": "Morris",
-  "result": "win",
-  "articles": [
-   "084"
-  ],
-  "location": "England",
-  "rounds": "22",
-  "time": "50 minutes",
-  "stakes": "10 pounds a side",
-  "questionable": true
- },
- {
   "id": "jones-undated",
   "opponent": "Jones",
   "result": "win",
   "articles": [
    "090"
   ],
-  "questionable": true
- },
- {
-  "id": "bob-sails-undated",
-  "opponent": "Bob Sails",
-  "result": "loss",
-  "articles": [
-   "291"
-  ],
-  "location": "England",
-  "time": "unknown (printed '? hours and 40 minutes')",
-  "stakes": "£50 a side",
-  "questionable": true
- },
- {
-  "id": "white-clark-undated",
-  "opponent": "White Clark",
-  "result": "?",
-  "articles": [
-   "303"
-  ],
-  "location": "England",
-  "questionable": true
- },
- {
-  "id": "tony-gould-undated",
-  "opponent": "Tony Gould",
-  "result": "?",
-  "articles": [
-   "303"
-  ],
-  "location": "England",
-  "questionable": true
- },
- {
-  "id": "clark-undated",
-  "opponent": "Clark",
-  "result": "win",
-  "articles": [
-   "465"
-  ],
-  "stakes": "£25 each",
-  "questionable": true
- },
- {
-  "id": "wright-undated",
-  "opponent": "Wright",
-  "result": "win",
-  "articles": [
-   "465"
-  ],
-  "stakes": "£25 each",
-  "questionable": true
- },
- {
-  "id": "john-young-undated",
-  "opponent": "John Young",
-  "result": "win",
-  "articles": [
-   "465"
-  ],
-  "stakes": "£25 each",
-  "questionable": true
- },
- {
-  "id": "george-nes-undated",
-  "opponent": "George Nes",
-  "result": "win",
-  "articles": [
-   "521"
-  ],
-  "location": "England",
-  "rounds": "17",
-  "time": "1 hour 2 minutes",
-  "stakes": "£25 a side",
-  "questionable": true
- },
- {
-  "id": "jim-sella-undated",
-  "opponent": "Jim Sella",
-  "result": "win",
-  "articles": [
-   "577"
-  ],
-  "rounds": "15",
-  "time": "22 minutes",
-  "stakes": "$500 a side",
-  "questionable": true
- },
- {
-  "id": "jack-wned-undated",
-  "opponent": "Jack Wned",
-  "result": "?",
-  "articles": [
-   "577"
-  ],
-  "stakes": "5 pounds a side",
   "questionable": true
  },
  {
@@ -1774,24 +1575,6 @@ export const fights = [
    "642"
   ],
   "location": "St. Louis",
-  "questionable": true
- },
- {
-  "id": "fred-watkins-undated",
-  "opponent": "Fred Watkins",
-  "result": "?",
-  "articles": [
-   "678"
-  ],
-  "questionable": true
- },
- {
-  "id": "joe-coburn-undated",
-  "opponent": "Joe Coburn",
-  "result": "?",
-  "articles": [
-   "725"
-  ],
   "questionable": true
  },
  {

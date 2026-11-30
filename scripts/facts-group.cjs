@@ -60,14 +60,29 @@ const tally = (arr) => {
 };
 function bouts() {
   const N = names(), meta = articleMeta();
-  const seeds = rd(path.join(IDX, "bout-seeds.json")).seeds;
+  const seedFile = rd(path.join(IDX, "bout-seeds.json"));
+  const seeds = seedFile.seeds;
+  // Hand fixes by fight entry id (<article>.f<n>): "split" one entry naming several men into one per man
+  // (ids <fid>-1, <fid>-2 ...), "assign" an entry to a seed id, "drop" an entry that isn't a bout (value: why).
+  const fixes = seedFile.fixes || {}; const assign = fixes.assign || {}, split = fixes.split || {}, drop = fixes.drop || {};
   const claims = rd(path.join(IDX, "claims.json"));
-  const out = {}; const unassigned = [];
+  const out = {}; const unassigned = []; const dropped = [];
   for (const s of seeds) out[s.id] = { id: s.id, opponent: s.opponents[0], seed_date: s.date, entries: [] };
   for (const d of docs()) {
+    const entries = [];
     d.fights.forEach((x, i) => {
+      const fid = `${d.id}.f${i + 1}`;
+      if (split[fid]) split[fid].forEach((name, k) => entries.push([`${fid}-${k + 1}`, { ...x, opponent: name, notes: `${x.notes || ""} (split from ${fid})`.trim() }]));
+      else entries.push([fid, x]);
+    });
+    entries.forEach(([fid, x]) => {
       const opp = N.people[x.opponent] || x.opponent;
-      const e = { fid: `${d.id}.f${i + 1}`, article: d.id, published: (meta[d.id] || {}).published || "", ...x, opponent_canonical: opp };
+      const e = { fid, article: d.id, published: (meta[d.id] || {}).published || "", ...x, opponent_canonical: opp };
+      if (drop[fid]) { dropped.push({ ...e, why: drop[fid] }); return; }
+      if (assign[fid]) {
+        if (!out[assign[fid]]) throw new Error(`fixes.assign: ${fid} → unknown seed ${assign[fid]}`);
+        out[assign[fid]].entries.push(e); return;
+      }
       let cands = seeds.filter((s) => s.opponents.includes(opp));
       // A bare surname ("Davis", "Gallagher") may match the seeds of several men with that surname.
       if (!cands.length && !/\s/.test(opp)) cands = seeds.filter((s) => s.opponents.some((o) => o.split(" ").pop() === opp));
@@ -113,12 +128,16 @@ function bouts() {
       claims: Object.entries(claimBout).filter(([, id]) => id === b.id).map(([cid]) => cid), entries: E,
     };
   }).sort((a, b) => (toNum(a.date[0] && a.date[0][0]) || 9999) - (toNum(b.date[0] && b.date[0][0]) || 9999));
-  wr(path.join(IDX, "bouts.json"), { bouts: res, unassigned, unattached_fight_claims: fightClaims.filter((c) => !claimBout[c.cid]).map((c) => c.cid) });
+  for (const k of [...Object.keys(assign), ...Object.keys(split), ...Object.keys(drop)]) {
+    const used = res.some((b) => b.entries.some((e) => e.fid === k || e.fid.startsWith(k + "-"))) || dropped.some((e) => e.fid === k || e.fid.startsWith(k + "-"));
+    if (!used) console.warn(`fixes: ${k} matches no fight entry`);
+  }
+  wr(path.join(IDX, "bouts.json"), { bouts: res, unassigned, dropped, unattached_fight_claims: fightClaims.filter((c) => !claimBout[c.cid]).map((c) => c.cid) });
   for (const b of res) {
     const r = b.result.map(([k, n]) => `${k}×${n}`).join(" ");
     console.log(`${b.auto ? " " : "*"} ${b.id.padEnd(22)} ${String(b.entries.length).padStart(3)} entries ${String(b.articles.length).padStart(3)} arts | ${(b.date[0] || ["?"])[0].padEnd(10)} | ${r}`);
   }
-  console.log(`unassigned entries: ${unassigned.length}; fight claims not attached to a bout: ${fightClaims.length - Object.keys(claimBout).length}/${fightClaims.length}`);
+  console.log(`dropped entries: ${dropped.length}; unassigned entries: ${unassigned.length}; fight claims not attached to a bout: ${fightClaims.length - Object.keys(claimBout).length}/${fightClaims.length}`);
 }
 
 // ---------- buckets ----------
@@ -377,7 +396,7 @@ function build() {
       stakes: pick(wtally(E, "stakes")), rules: pick(wtally(E, "rules"), 1), disputed, details,
     };
     if (/canceled|broken up/.test(result) && !/win|loss|draw/.test(result)) f.plannedOnly = result === "canceled";
-    if (b.auto && b.articles.length < 2) f.questionable = true;
+    if ((b.auto && b.articles.length < 2) || s.questionable) f.questionable = true;
     if (b.opponent === "unknown" || /,| and /.test(b.opponent)) f.questionable = true;
     for (const k of Object.keys(f)) if (f[k] === "" || (Array.isArray(f[k]) && !f[k].length && k !== "articles")) delete f[k];
     return f;
