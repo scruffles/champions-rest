@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-01
+
+### Added
+- Pictures page (`/media`, in the menu): six featured pictures, cleaned from the best scans, and 23 thumbnails of Tom Allen, his fights and Champion's Rest, each with its paper and date and, where there is one, a link to its article (`data/media.js`)
+- `scripts/build-media.cjs` makes the page's images from the uncleaned cuts (trim, tone, spots, thin scratches, print dots; nothing redrawn); `npm run upload-images` now syncs `public/images/pictures/media/` too
+- Front page: Map and Pictures cards under "In this edition", in full rows of three, two or one
+
+### Changed
+- Menu: five links (Biography, Record, Map, Pictures, Articles), down from seven with Pictures. The title links home, "About this site" moves to the top line in place of "The life of Tom Allen 1839–1903", and the search box says "search the archive…" instead of having a label
+- Menu, small screens: all five links stay on one line down to 320px, in the scrolled bar too, where the title is shortened to "C.R." at 960px and below; phones no longer show the date; on tablets search stays on the same line as the links
+
 ## 2026-11-30
 
 ### Added
@@ -211,7 +222,7 @@
 
 ### Facts Index
 - 219 facts still carry a free-text `conflict` note; split any that matter into versions with `review/facts-index/fact-disputes.json`
-- Maybe later: a facts page and a quotes page built from the index (`data/facts.js`, `data/quotes.js`)
+- Maybe later: a facts page and a quotes page built from the index (`data/facts.js`, `data/quotes.js`); in the menu they go under Sources (see Menu)
 
 ### Record Page
 - 7 entries are still Questionable (one unclear source each: Patsy Reardon, Johnny Dyer, John Dwyer, "Jones", Dublin Tricks, Bob Farrell, the India matches); confirm or drop them if better sources turn up
@@ -219,15 +230,37 @@
 - "Young Gould" is taken to be Jack Gould; the old hand-made list had a separate win over "Young". Check if a source settles it
 - Add more textual summaries and quotes to each entry (quotes are now in `data/quotes.js`)
 
+### Menu
+The menu is option D, so far with no groups. Keep five main links: add new pages in groups, not as a sixth link. Mockups are in `unpublished/design/menu-options/` (not in git); `options-2026-12-01.png` shows every option as first drawn. Its HTML files load the site's current styles, so they no longer match.
+
+Where new pages go (group names are suggestions, not final):
+
+| Main link | Pages, in order |
+|---|---|
+| **His life** (now Biography) | Biography · Timeline · People · The saloon |
+| **Record** | on its own |
+| **Map** | on its own |
+| **Pictures** | on its own |
+| **Sources** (now Articles) | Articles · Quotes · Facts |
+
+- **When to group:** rename Biography to "His life" when its first new page (Timeline, People or the saloon) is ready, and Articles to "Sources" when Quotes or Facts is. Not "Archive": the full article list is already "The Archive". Existing page addresses stay the same
+- **How groups work (not built yet):** no drop-downs. The main link opens the group's first page and stays highlighted on all of its pages, including each person's page. The group's pages are listed on a line below the menu, with the current one marked; Record, Map and Pictures have no such line. It isn't in the scrolled bar or the map's full-screen header. On phones it goes below search
+- **Room:** His life's four links nearly fill a 390px phone (the group line hasn't been checked on narrower ones), so a fifth needs another look. People is one link to a list of people; each person's page is reached from there
+- **Timeline:** decide first what it adds to the map's timeline of his life (legal troubles, saloon openings). If it becomes a section of the Biography, it needs no menu link
+- **Front page:** add an "In this edition" card for each new main page, and keep the rows full (six cards now). Grouped pages are less visible in the menu, so the cards matter more
+- **Option B (liked, kept as the alternative):** three items, **His life ▾ · Articles · About**. His life is a drop-down with Biography, Record, Map and Pictures, and would also get Timeline, People and the saloon (seven in all). Quotes and Facts would need a place, such as a drop-down under Articles. The title links home, and the scrolled bar shortens it to "C.R." on phones. *For:* the shortest menu, and it keeps About in it. *Against:* Biography, Record, Map and Pictures each take two clicks, seven is a long drop-down, and it has to work by touch, keyboard and screen reader (open and close, Escape, click outside). *Reconsider it* when the new pages are built, if D's second line feels crowded or groups need more pages than fit on it
+- **Other options not chosen:** C, one "☰ Contents" button that opens a list of pages with short descriptions (most room, but hides every page; a mix of A on desktop and C on phones means maintaining two menus). A, all pages as separate links (with all five possible new pages, ten links: they wrap, and the scrolled bar cuts some off)
+- **Not done:** the scrolled bar has no search on phones (as before) and no About link; its links are about 12px on a 390px phone and 10px at 320px
+
 ### New Pages
-- **Timeline:** Tom Allen's life in order (fights, saloon openings, legal troubles, death), as its own page or a section
-- **People:** a page per notable figure (Jem Mace, Joe Goss, John L. Sullivan, Mike McCoole, etc.) with a mini-bio, their relationship to Allen through linked articles, and external links
-- **Champion's Rest saloon:** a page for the Market Street saloon (legal incidents, patrons, entertainment, closure)
+- **Timeline:** Tom Allen's life in order (fights, saloon openings, legal troubles, death), as its own page or a section (menu: His life)
+- **People:** a page per notable figure (Jem Mace, Joe Goss, John L. Sullivan, Mike McCoole, etc.) with a mini-bio, their relationship to Allen through linked articles, and external links (menu: His life)
+- **Champion's Rest saloon:** a page for the Market Street saloon (legal incidents, patrons, entertainment, closure) (menu: His life)
 - **Map:** downtown St. Louis (`/map`), the city and river level, the America view (`/map/america`) with 1877 railroads, and full-screen mode are done. Still to do on the city level: the old county roads, parks and cemeteries are drawn with today's routes and outlines (Calvary has grown since 1875); Horseshoe Lake is today's shape (the survey doesn't reach it); the Eight-Mile House and Mount Olive House camps aren't located.
 - **Map pictures:** optional pictures on place cards, captioned as the block or corner unless the building is certain. Candidates are in `unpublished/media/place-photos/` (`sources.json` has links, dates, rights and cautions): good ones for 417 Washington, Fourth and Washington, Hennessy's and the Daly fight; check each one's rights and credit before publishing. The headstone photo on Find a Grave needs its photographer's permission (or take our own). Still looking for 619 Market (try the Missouri Historical Society catalogue in a browser), Mozart Hall, the Fifth Street saloon and the Baptist Hospital
 - **Masonic Hall:** check whether the hall where he umpired in January 1883 is the one photographed at Seventh and Market in 1880, and add it to the map if so
 - **Biography, headstone:** it says a benefit paid for his headstone, with no source; article 208 only says the benefit was planned. Find out who put up the present stone and when
-- **Media:** photographs and drawings of Tom Allen with captions and links to their articles, or merge the missing ones into the existing media page
+- **Pictures page:** the pictures printed in 1934 (247) and 1941 (255, including a featured one) were kept on the page, but their rights still need checking; decide whether the Biography should use these larger copies
 
 ### Articles & Scans
 - **Go through `unpublished/`** (its `README.md` lists what is where) and decide for each item: put it on the site, keep it archived, or delete it. Known items:
@@ -239,8 +272,9 @@
 - Add newly found articles (review them, then extract and index their facts as described in `.claude/CLAUDE.md`). New pages go in `unpublished/new-articles/` for `scripts/import_articles.js`
 - 25 articles link to a full page that isn't on file anywhere (not on this Mac, the NAS copy or S3): 023, 026, 031, 064, 083, 089, 101, 108, 110, 116, 120, 121, 122, 126, 139, 144, 166, 193, 207, 222, 231, 244, 245, 248, 254. Download them from newspapers.com or clear the link; another 15 never had one
 - Download better scans for the pages in `review/MISSING-PAGES.md` where it would help, most of all 974 ("Tom Allen Badly Beaten"), 931 and 769
-- Go through every full-page scan for photographs and drawings of Tom Allen (portraits, sketches), noting the page, article id and caption, for the Media page
-- **Picture archive:** gather every picture we have (portraits, sketches, photographs, period maps, scans) into one archive, clean up what we can (crop, straighten, remove stains and noise, keeping the original next to each cleaned copy), and record the source of each one (paper or collection, date, page, URL, article id, rights); the Media page draws from it
+- **Pictures, left to check:** full pages from before 1884 (504 articles; only their clippings were checked); the 1884-and-later articles with no full page; sources for the site's `image-255b.jpg` (a fight drawing) and `tom-allen2.jpg`; a better scan of the *Famous Fights in the Prize Ring* engraving and the 1864 *Illustrated Sporting News* portrait; the St. Louis Star of 4 February 1912 (Part II of the Allen-Mace story, promised with pictures by George Grinham); the full-length 1869 photo by Louis Umber (article 330). Articles 1000 and 1004: re-cut the clippings to include his photo
+- **619 Market:** the 1901 photo in article 996 shows the Champion's Rest sign on Market Street, and article 203 (1903) shows its front; use them on the map's place card
+- **Picture archive:** 45 pictures are in `unpublished/media/pictures/` (originals, cleaned copies, catalog; look through `review.html`) and 29 are on the Pictures page. Left out: opponents, other people, extra copies, and the fight drawing with no known source. Still to do: add rights for each, and bring in period maps and other scans
 
 ### Site & Infrastructure
 - Test the redesign in Safari and on iPhone (only desktop Chrome has been checked), including the new pinch zoom in the article viewer

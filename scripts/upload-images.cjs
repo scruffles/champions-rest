@@ -1,4 +1,4 @@
-// Uploads article images, transcripts and thumbnails to S3.
+// Uploads article images, transcripts, thumbnails and the Pictures page's images to S3.
 // Usage: npm run upload-images [-- --dryrun]
 const fs = require("fs");
 const path = require("path");
@@ -7,6 +7,7 @@ const { spawnSync } = require("child_process");
 const root = path.join(__dirname, "..");
 const BUCKET = "s3://champions-rest.com";
 const articlesDir = path.join(root, "public", "images", "articles");
+const mediaDir = path.join(root, "public", "images", "pictures", "media"); // scripts/build-media.cjs
 const thumbsDir = path.join(root, "public", "images", "thumbs");
 const dryRun = process.argv.includes("--dryrun");
 
@@ -63,7 +64,8 @@ const sync = (from, to, label, extra = []) => {
 
 const ok =
   sync(articlesDir, `${BUCKET}/images/articles/`, "article images and transcripts", ["--exclude", ".DS_Store"]) &&
-  sync(thumbsDir, `${BUCKET}/images/thumbs/`, "thumbnails");
+  sync(thumbsDir, `${BUCKET}/images/thumbs/`, "thumbnails") &&
+  sync(mediaDir, `${BUCKET}/images/pictures/media/`, "Pictures page images", ["--exclude", ".DS_Store"]);
 
 if (!ok) fail(["An upload failed. Check the error above, then run this again; files already uploaded are skipped."]);
 console.log(dryRun ? "\nDry run finished. Nothing was uploaded." : "\nUpload finished.");

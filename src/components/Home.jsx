@@ -5,6 +5,8 @@ import { ARTICLES, BY_ID, FIRST_YEAR, LAST_YEAR, MONTHS_LONG, todaysPick } from 
 const SECTIONS = [
   { to: "/biography", img: "/images/pictures/image-180a.jpg", pos: "center 20%", kicker: "Biography", title: "His Life, From Birmingham to Market Street", body: "Gunsmith, soldier, prize fighter and saloon keeper, told from the newspapers of the day with every claim sourced.", cta: "Read the biography" },
   { to: "/record", img: "/images/pictures/image-255b.jpg", pos: "center 35%", kicker: "The record", title: "Every Fight, Challenge and Rumor", body: "Bouts from 1860 to 1882, with stakes, rounds and the conflicting reports behind each result.", cta: "See the fight record" },
+  { to: "/map", img: "/images/pictures/media/996-champions-rest-street.jpg", pos: "center", kicker: "Map", title: "His St. Louis, Then and Now", body: "His homes, saloons and fights on our own maps of 1870s St. Louis and America, with today's city to compare.", cta: "Explore the map" },
+  { to: "/media", img: "/images/pictures/media/1000-top-hat.jpg", pos: "center 55%", kicker: "Pictures", title: "Tom Allen in Pictures", body: "Portraits, fights and scenes at Champion's Rest, most of them from the newspapers.", cta: "See the pictures" },
   { to: "/articles", img: "/images/thumbs/image-400.jpg", pos: "top", kicker: "Articles", title: "The Press on Tom Allen", body: "Featured stories, collections and the full archive arranged by the chapters of his life.", cta: "Browse the articles" },
   { to: "/about", img: "/images/pictures/champions-rest.jpg", pos: "center 60%", kicker: "About", title: "Why “Champion's Rest”?", body: "How a genealogy project turned into this archive, and the saloon it is named after.", cta: "About this site" },
 ];

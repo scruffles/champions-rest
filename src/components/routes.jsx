@@ -7,6 +7,7 @@ import Archive from "./articles/Archive";
 import ArticleDetail from "./articles/ArticleDetail";
 import Biography from "./Biography";
 import Record from "./Record";
+import Media from "./Media";
 import About from "./About";
 
 // The map page loads on first visit: its drawings and outlines are a large share of the site's code.
@@ -42,6 +43,7 @@ const routes = () => (
           <Route path="/articles" Component={Highlights} />
           <Route path="/articles/archive" Component={Archive} />
           <Route path="/articles/:id/:selection?" Component={ArticleDetail} />
+          <Route path="/media" Component={Media} />
           <Route path="/about" Component={About} />
         </Routes>
       </main>

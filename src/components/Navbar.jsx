@@ -4,19 +4,20 @@ import Search from "./Search";
 import { InkFilter, useHtmlClass } from "./shared";
 import { ARTICLES, todayLabel } from "../lib/articles";
 
+// Five links, the most that fit a phone. The title links home and About is in the dateline. New pages go in
+// a group under one of these, not as a sixth link: see "Menu" in the CHANGELOG backlog.
 const NAV = [
-  ["/", "Front page"],
   ["/biography", "Biography"],
-  ["/articles", "Articles"],
   ["/record", "Record"],
   ["/map", "Map"],
-  ["/about", "About"],
+  ["/media", "Pictures"],
+  ["/articles", "Articles"],
 ];
 
 const NavLinks = ({ label }) => (
   <nav aria-label={label}>
     {NAV.map(([to, text]) => (
-      <NavLink key={to} to={to} end={to === "/"}>
+      <NavLink key={to} to={to}>
         {text}
       </NavLink>
     ))}
@@ -53,8 +54,8 @@ export default function Navbar() {
       <header className="masthead">
         <div className="dateline">
           <span>Vol. I · {ARTICLES.length.toLocaleString()} articles</span>
-          <span>St. Louis · {todayLabel()}</span>
-          <span>The life of Tom Allen 1839–1903</span>
+          <span className="dateline-date">St. Louis · {todayLabel()}</span>
+          <NavLink to="/about">About this site</NavLink>
         </div>
         <div className="nameplate">
           <InkFilter />
@@ -71,8 +72,9 @@ export default function Navbar() {
 
       <div className={`compact-bar ${compact ? "shown" : ""}`} aria-hidden={!compact} {...(compact ? {} : { inert: "" })}>
         <div className="compact-inner">
-          <Link to="/" className="compact-title">
-            Champion's Rest
+          <Link to="/" className="compact-title" aria-label="Champion's Rest, front page">
+            <span className="title-full">Champion's Rest</span>
+            <span className="title-short">C.R.</span>
           </Link>
           <NavLinks label="Main (compact)" />
           <Search />

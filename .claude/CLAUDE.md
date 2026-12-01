@@ -78,6 +78,14 @@ The map page (`/map`, `/map/america`, `src/components/lifemap/`) draws only our 
 - Checks: `node scripts/lifemap/check-overlay.cjs 1875|today|city-1875|city-today` draws our layers over the period scan or OSM tiles in `review/work/maps/check/`; the city check marks each control point's error. `studley-tile.mjs` makes gridded tiles for reading coordinates off the scan.
 - The fetch scripts cache raw downloads in `review/work/maps/` (Overpass is often busy; just re-run).
 
+## Pictures
+
+The Pictures page (`/media`, `src/components/Media.jsx`) lists `data/media.js`. Its images are made by `node scripts/build-media.cjs` (`--preview` writes only the cleaned copies) from the untouched cuts in `unpublished/media/pictures/originals/`; crops and cleanup settings are the script's `RECIPES`. Never edit an original or use AI to redraw a picture. Upload with `npm run upload-images` before pushing a change to the page.
+
+## Menu
+
+The menu (`src/components/Navbar.jsx`) keeps five links, the most that fit on one line on a phone. Before adding a page, check "Menu" in the CHANGELOG backlog for the group it belongs in; don't add a sixth link.
+
 ## Clippings
 
 Clippings are cut from the full page with the `crop-clipping` skill (`.claude/skills/crop-clipping/`): `SKILL.md` for the agent cutting, `REVIEW.md` for the reviewer, `BATCH.md` for batches. Tools: `scripts/cut-clipping.cjs` (snaps to column rules, follows tilt, stacks columns) and `scripts/clip-tools.cjs` (`todo`, `locate`, `view`, `page`, `tiles`, `pages`). Re-cut clippings are installed as `public/images/articles/image-<id>c.jpg` with `localCopyEdited` pointing at them; `npm run upload-images` syncs them to S3. The re-cut of all cut-off clippings finished on 2026-11-15 (only 769, a torn scan, is left).

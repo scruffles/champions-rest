@@ -65,11 +65,10 @@ export default function Search() {
   return (
     <div className="search" ref={boxRef}>
       <label className="search-box">
-        <span className="search-label">Search</span>
         <input
           type="search"
           aria-label="Search the archive"
-          placeholder="the archive…"
+          placeholder="search the archive…"
           value={query}
           onFocus={() => {
             loadIndex().then(setIndex);
