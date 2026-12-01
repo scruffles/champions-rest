@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { HOME, distanceKm, viewOfPlace, nearHome, homePlace, isFightPlace, arcPath, visibleLabels, fitView, boxesOverlap, placeBoxes, fitStreetLabels } from "./views.mjs";
+import { HOME, distanceKm, viewOfPlace, onStLouisMap, stlLevelOf, nearHome, homePlace, isFightPlace, arcPath, visibleLabels, fitView, boxesOverlap, placeBoxes, fitStreetLabels } from "./views.mjs";
 
 const P = (id, level, lat, lon, extra = {}) => ({ id, level, lat, lon, kind: "travel", fights: [], ...extra });
 const places = [
@@ -24,6 +24,20 @@ test("viewOfPlace", () => {
   assert.equal(viewOfPlace({ level: "america" }), "america");
   assert.equal(viewOfPlace({ level: "atlantic" }), "america");
   assert.equal(viewOfPlace(undefined), "stl");
+  // nearby towns and islands inside the city frame open the St. Louis map
+  assert.equal(viewOfPlace({ level: "america", lat: 38.6245, lon: -90.1509 }), "stl");
+  assert.equal(viewOfPlace({ level: "america", lat: 41.8781, lon: -87.6298 }), "america");
+});
+
+test("onStLouisMap and stlLevelOf", () => {
+  assert.equal(onStLouisMap({ level: "downtown", lat: 38.63, lon: -90.19 }), true);
+  assert.equal(onStLouisMap({ level: "city", lat: 38.6567, lon: -90.22 }), true);
+  assert.equal(onStLouisMap({ level: "america", lat: 38.772, lon: -90.139 }), true);
+  assert.equal(onStLouisMap({ level: "america", lat: 38.45, lon: -91.0085 }), false);
+  assert.equal(onStLouisMap(homePlace(places)), false); // the St. Louis marker belongs to the America map
+  assert.equal(onStLouisMap({ level: "atlantic", lat: 52.48, lon: -1.89 }), false);
+  assert.equal(stlLevelOf({ level: "downtown" }), "downtown");
+  assert.equal(stlLevelOf({ level: "america" }), "city");
 });
 
 test("nearHome groups america places within 30 km of St. Louis", () => {

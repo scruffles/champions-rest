@@ -1,4 +1,6 @@
 // Which map shows a place, the St. Louis marker on the America map, arcs and label thinning.
+import { FRAMES, inFrame } from "./projection.mjs";
+
 export const HOME = { lat: 38.627, lon: -90.199 };
 export const NEAR_KM = 30;
 
@@ -10,7 +12,15 @@ export function distanceKm(a, b) {
   return 2 * 6371 * Math.asin(Math.sqrt(h));
 }
 
-export const viewOfPlace = (p) => (p && (p.level === "america" || p.level === "atlantic") ? "america" : "stl");
+// The St. Louis map holds downtown and city places, and the nearby towns and river islands inside its city
+// frame (East St. Louis, Belleville, Chouteau Island...). The virtual St. Louis marker stays on America.
+export const onStLouisMap = (p) =>
+  !!p && (p.level === "downtown" || p.level === "city" || (p.level === "america" && !p.grouped && typeof p.lat === "number" && inFrame(FRAMES.city, p.lon, p.lat)));
+
+// Which of the St. Louis map's two drawings shows a place: the detailed downtown one, or the city and river.
+export const stlLevelOf = (p) => (p && p.level === "downtown" ? "downtown" : "city");
+
+export const viewOfPlace = (p) => (!p || onStLouisMap(p) ? "stl" : "america");
 
 // America-level places too close to St. Louis to show apart at this scale.
 export function nearHome(places, home = HOME, km = NEAR_KM) {
@@ -103,11 +113,21 @@ export function placeBoxes(boxes, obstacles = []) {
   return new Set(kept.map((b) => b.id));
 }
 
-// Street and water names at zoom k (screen px per map unit), in screen px. Minor names wait for k >= 0.9;
-// major names go first; a name that would cover a blocker (pin dots and labels) or another name is left out.
-export function fitStreetLabels(labels, k, blockers = [], { charEm = 0.6, fontPx = 11 } = {}) {
-  const cands = labels.filter((l) => l.cls === "major" || k >= 0.9).sort((a, b) => (a.cls !== "major") - (b.cls !== "major"));
-  const boxes = cands.map((l, i) => ({ id: `l${i}`, l, x: l.x * k, y: l.y * k, w: l.text.length * fontPx * charEm + 6, h: fontPx + 4, angle: l.angle }));
-  const shown = placeBoxes(boxes, blockers);
-  return boxes.filter((b) => shown.has(b.id)).map((b) => b.l);
+// Street and water names at zoom k (screen px per map unit), in screen px. Town names, then major streets,
+// go first and always try; the rest wait for k >= 0.9; a name that would cover a blocker (pin dots and labels) or
+// another name is left out.
+const FIRST = new Set(["major", "town"]);
+// Screen size of each kind of map name, in px (MapLayer draws them at this size).
+export const LABEL_PX = { town: 15, "town-small": 11.5, water: 12, park: 10.5 };
+export const labelPx = (cls) => LABEL_PX[cls] || 11;
+export function fitStreetLabels(labels, k, blockers = [], { charEm = 0.6, dots = null } = {}) {
+  const rank = (l) => (l.cls === "town" ? 0 : l.cls === "major" ? 1 : 2); // town names, then major streets, then the rest
+  const cands = labels.filter((l) => FIRST.has(l.cls) || k >= 0.9).sort((a, b) => rank(a) - rank(b));
+  const boxes = cands.map((l, i) => ({ id: `l${i}`, l, x: l.x * k, y: l.y * k, w: l.text.length * labelPx(l.cls) * charEm + 6, h: labelPx(l.cls) + 4, angle: l.angle }));
+  // Town names only have to keep clear of the pin dots (given as dots): a pin's label gives way to them.
+  const towns = boxes.filter((b) => b.l.cls === "town");
+  const keptTowns = dots ? placeBoxes(towns, dots) : new Set();
+  const rest = dots ? boxes.filter((b) => b.l.cls !== "town") : boxes;
+  const shown = placeBoxes(rest, [...blockers, ...towns.filter((b) => keptTowns.has(b.id))]);
+  return boxes.filter((b) => shown.has(b.id) || keptTowns.has(b.id)).map((b) => b.l);
 }

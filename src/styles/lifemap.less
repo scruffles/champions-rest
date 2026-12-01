@@ -1,4 +1,6 @@
-// Life map (/map). Variables come from index.less.
+// Life map (/map). Loaded with the map page itself (LifeMap.jsx), not with the rest of the site.
+@import "./vars.less";
+
 @today-ink: #3b4a55;
 @today-blue: #1f5f8b;
 
@@ -107,6 +109,10 @@
   }
   &.is-dragging {
     cursor: grabbing;
+  }
+  &:focus-visible {
+    outline: 3px solid @red;
+    outline-offset: -3px;
   }
 }
 
@@ -275,6 +281,152 @@
     fill: @today-ink;
     text-anchor: middle;
     dominant-baseline: central;
+  }
+}
+
+// The city and river level. One map unit here is ~23 m, so lines keep a steady width on screen instead of
+// scaling with the map (vector-effect), and the widths below are screen px.
+.lm-level-city {
+  path {
+    vector-effect: non-scaling-stroke;
+  }
+  .lm-water,
+  .lm-lake,
+  .lm-channel {
+    fill-rule: evenodd; // islands are holes in the river
+  }
+  .lm-water-edge {
+    fill: none !important;
+  }
+  .lm-water-fill {
+    stroke: none !important;
+  }
+  .lm-limits,
+  .lm-rail {
+    fill: none;
+  }
+  .lm-limits {
+    stroke-width: 1.5;
+    stroke-dasharray: 7 4;
+  }
+  .lm-label-town,
+  .lm-label-town-small {
+    letter-spacing: 0.14em;
+    font-weight: 700;
+  }
+  .lm-label-water {
+    font-style: italic;
+    letter-spacing: 0.06em;
+  }
+  .lm-label-park,
+  .lm-label-landmark {
+    font-style: italic;
+  }
+  &.lm-then {
+    .lm-water,
+    .lm-lake,
+    .lm-channel {
+      fill: #c3c6b8; // a little cooler than the land and the hatched town
+      stroke: @ink-warm;
+      stroke-width: 2; // half of it is under the fill
+    }
+    .lm-bar {
+      fill: #ddd3b8; // sand bars and mud flats, pale against the water
+      stroke: #b3a685;
+      stroke-width: 0.6;
+      stroke-dasharray: 2 2;
+    }
+    .lm-town {
+      fill: url(#lm-town-hatch);
+      stroke: #8f8063;
+      stroke-width: 0.8;
+    }
+    .lm-town-ground {
+      fill: #e0d4ba;
+    }
+    .lm-town-line {
+      stroke: #9c8d70;
+      stroke-width: 1.4;
+      vector-effect: none;
+    }
+    .lm-park,
+    .lm-cemetery {
+      fill: #d9d4b4;
+      stroke: #9d9473;
+      stroke-width: 0.8;
+    }
+    .lm-limits {
+      stroke: #8a6d4a;
+    }
+    .lm-rail {
+      stroke: @ink;
+      stroke-width: 1.6;
+      stroke-dasharray: 5 3;
+    }
+    .lm-casing {
+      stroke: @ink-warm;
+    }
+    .lm-major-casing {
+      stroke-width: 3.6;
+    }
+    .lm-major {
+      stroke: @paper;
+      stroke-width: 1.8;
+    }
+    .lm-label {
+      paint-order: stroke;
+      stroke: rgba(230, 220, 198, 0.9);
+      stroke-linejoin: round;
+    }
+    .lm-label-major {
+      font-weight: 400;
+      letter-spacing: 0.08em;
+    }
+    .lm-label-water {
+      fill: #5c5240;
+    }
+  }
+  &.lm-today {
+    .lm-water,
+    .lm-lake,
+    .lm-channel {
+      fill: #a9cbe0;
+    }
+    .lm-park,
+    .lm-cemetery {
+      fill: #cfe3c4;
+    }
+    .lm-cemetery {
+      fill: #d6e0cf;
+    }
+    .lm-limits {
+      stroke: #6b7a86;
+    }
+    .lm-rail {
+      stroke: #8d969c;
+      stroke-width: 1.2;
+      stroke-dasharray: 4 3;
+    }
+    .lm-major-casing {
+      stroke-width: 3.4;
+    }
+    .lm-major {
+      stroke-width: 2;
+    }
+    .lm-motorway-casing {
+      stroke-width: 5;
+    }
+    .lm-motorway {
+      stroke-width: 3.4;
+    }
+    .lm-label {
+      paint-order: stroke;
+      stroke: rgba(255, 255, 255, 0.85);
+      stroke-linejoin: round;
+    }
+    .lm-label-water {
+      fill: #3d6f8f;
+    }
   }
 }
 
@@ -688,6 +840,16 @@ html.lm-full {
   stroke: #b9b1a3;
   stroke-width: 1;
   stroke-dasharray: 4 3;
+}
+
+// Railroads open by 1877: fine and quiet, so the red arcs stay on top in the eye.
+.lm-us-rail {
+  fill: none;
+  stroke: #6e665a;
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0.7;
 }
 
 .lm-us-border {

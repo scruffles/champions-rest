@@ -311,6 +311,27 @@ export const places = [
   "level": "city"
  },
  {
+  "id": "stl-baptist-hospital",
+  "name": "Baptist Hospital, where he died",
+  "kind": "death",
+  "city": "St. Louis",
+  "address": "Garrison and Franklin avenues (Franklin is now Dr. Martin Luther King Drive)",
+  "today": "North Garrison Avenue and Dr. Martin Luther King Drive",
+  "from": "1903-03-28",
+  "to": "1903-04-05",
+  "lat": 38.641,
+  "lon": -90.22,
+  "precision": "intersection",
+  "facts": [
+   "740",
+   "042",
+   "044"
+  ],
+  "fights": [],
+  "notes": null,
+  "level": "city"
+ },
+ {
   "id": "stl-grave",
   "name": "Grave: Calvary or Bellefontaine Cemetery",
   "kind": "burial",
@@ -327,6 +348,44 @@ export const places = [
   ],
   "fights": [],
   "notes": "CONFLICT: article 208 (1903-04-11) says 'his lot in Calvary Cemetery'; article 209 (1903-04-12) says 'out in Bellefontaine Cemetery'. The two cemeteries are next to each other in north St. Louis. The point sits between them until the lot is confirmed (Find a Grave or cemetery records).",
+  "level": "city"
+ },
+ {
+  "id": "stl-gravois-road",
+  "name": "Training on the Gravois road, about nine miles out",
+  "kind": "training",
+  "city": "St. Louis County",
+  "address": null,
+  "today": null,
+  "from": "1869-01",
+  "to": "1869-01",
+  "lat": 38.537,
+  "lon": -90.318,
+  "precision": "area",
+  "facts": [
+   "085"
+  ],
+  "fights": [],
+  "notes": "'Some nine miles from the city' on the Gravois road puts it around today's Affton and Grantwood Village; the pin only marks the distance along the road.",
+  "level": "city"
+ },
+ {
+  "id": "stl-bissells-point",
+  "name": "Bissell's Point (boarded the Galatea)",
+  "kind": "travel",
+  "city": "St. Louis",
+  "address": null,
+  "today": null,
+  "from": "1869-02-23",
+  "to": "1869-02-23",
+  "lat": 38.675,
+  "lon": -90.195,
+  "precision": "area",
+  "facts": [
+   "096"
+  ],
+  "fights": [],
+  "notes": "On the river at the foot of Bissell Street, north St. Louis (later the site of the Bissell's Point waterworks).",
   "level": "city"
  },
  {
@@ -349,6 +408,68 @@ export const places = [
   "level": "downtown"
  },
  {
+  "id": "fight-rhodes-point-1869",
+  "name": "Fight site: Ben Reddish's farm near Rhodes' Point",
+  "kind": "fight",
+  "city": "Mississippi River, Illinois",
+  "address": null,
+  "today": null,
+  "from": "1869-01-12",
+  "to": "1869-01-12",
+  "lat": 38.755,
+  "lon": -90.148,
+  "precision": "area",
+  "facts": [],
+  "fights": [
+   "002"
+  ],
+  "notes": "Article 303 (St. Louis paper, the next day) puts the fight 'on Chouteau island, near Rhodes' point, about twelve miles above the city, upon the same spot where McCoole and Davis fought' in 1866; other papers give '40 or 59 miles'. The pin is on the south end of Chouteau Island; Rhodes' Point itself isn't on the 1870 map.",
+  "level": "america"
+ },
+ {
+  "id": "fight-carroll-island",
+  "name": "Fight site: Carroll Island (also printed Foil's Island), about a mile below Quarantine",
+  "kind": "fight",
+  "city": "Mississippi River, Illinois side",
+  "address": null,
+  "today": null,
+  "from": "1869-02-23",
+  "to": "1870-01-25",
+  "lat": 38.479,
+  "lon": -90.261,
+  "precision": "area",
+  "facts": [
+   "188",
+   "189",
+   "190"
+  ],
+  "fights": [
+   "gallagher-1869-02"
+  ],
+  "notes": "The papers put it on the Illinois side 'opposite Quarantine station, twelve miles' below the city (article 307) and 'about a mile below Quarantine' (fights.js). The Mississippi River Commission's chart 114 (surveyed 1880) names Carroll Island there: the long island on the Illinois side opposite Jefferson Barracks and its national cemetery. It has since joined the shore.",
+  "level": "america"
+ },
+ {
+  "id": "fight-fosters-island",
+  "name": "Fight site: Foster's Island",
+  "kind": "fight",
+  "city": "Mississippi River, Illinois",
+  "address": null,
+  "today": null,
+  "from": "1869-06-15",
+  "to": "1869-08-17",
+  "lat": 38.325,
+  "lon": -90.35,
+  "precision": "area",
+  "facts": [],
+  "fights": [
+   "003",
+   "004"
+  ],
+  "notes": "The papers put it 22 to 26 miles down the river. The Mississippi River Commission's chart 113 (surveyed 1880) names Foster's Island on the Illinois side just below Kimmswick, Missouri, about 22 river miles below St. Louis. The pin is in the middle of the island.",
+  "level": "america"
+ },
+ {
   "id": "fight-chouteau-island",
   "name": "Fight site: Chouteau Island, about 14 miles above St. Louis",
   "kind": "fight",
@@ -357,8 +478,8 @@ export const places = [
   "today": null,
   "from": "1869-08-17",
   "to": "1873-09-23",
-  "lat": 38.71,
-  "lon": -90.17,
+  "lat": 38.772,
+  "lon": -90.139,
   "precision": "area",
   "facts": [
    "149"
@@ -366,7 +487,7 @@ export const places = [
   "fights": [
    "008"
   ],
-  "notes": "Gallagher fight 1869 and McCoole fight 1873. The island still exists but its outline has changed. Fight 004 (1869-08-17) is placed at Foster's Island in fights.js and at Chouteau Island in fact 149. Check which.",
+  "notes": "Gallagher fight 1869 and McCoole fight 1873. The island is the land between the main channel and the back channel on the Illinois side, opposite the Chain of Rocks; on the Studley 1870 map it lies at the same place as today's Chouteau Island (the pin used to sit on Cabaret Island). Fight 004 (1869-08-17) is placed at Foster's Island in fights.js and at Chouteau Island in fact 149. Check which.",
   "level": "america"
  },
  {

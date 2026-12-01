@@ -15,9 +15,11 @@ function makeFrame(id, west, south, east, north, width) {
 }
 
 // downtown: Cass Ave to Chouteau Ave, 18th St to the Illinois bank
+// city: St. Louis and the river from Foster's Island (below Kimmswick) to Chouteau Island, Kirkwood to Belleville
 // america: Kansas to the Atlantic, the Gulf to Toronto
 export const FRAMES = {
   downtown: makeFrame("downtown", -90.2055, 38.6155, -90.172, 38.6435, 1800),
+  city: makeFrame("city", -90.42, 38.3, -89.95, 38.82, 1800),
   america: makeFrame("america", -98, 28.5, -66, 46, 1600),
 };
 

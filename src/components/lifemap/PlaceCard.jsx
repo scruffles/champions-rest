@@ -87,7 +87,7 @@ export default function PlaceCard({ place, onMap, lookup, onSelect }) {
         <ul className="lm-card-fights">
           {placeFights.map((f) => (
             <li key={f.id}>
-              <Link to="/record">vs. {f.opponent}</Link>, {formatDate(f.date)} · {f.result}
+              <Link to={`/record?fight=${encodeURIComponent(f.id)}`}>vs. {f.opponent}</Link>, {formatDate(f.date)} · {f.result}
             </li>
           ))}
         </ul>

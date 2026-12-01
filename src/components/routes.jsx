@@ -8,7 +8,14 @@ import ArticleDetail from "./articles/ArticleDetail";
 import Biography from "./Biography";
 import Record from "./Record";
 import About from "./About";
-import LifeMap from "./lifemap/LifeMap";
+
+// The map page loads on first visit: its drawings and outlines are a large share of the site's code.
+const LifeMap = React.lazy(() => import("./lifemap/LifeMap"));
+const MapPage = () => (
+  <React.Suspense fallback={<p className="muted lm-loading">Loading the map…</p>}>
+    <LifeMap />
+  </React.Suspense>
+);
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -31,7 +38,7 @@ const routes = () => (
           <Route path="/" Component={Home} />
           <Route path="/biography" Component={Biography} />
           <Route path="/record" Component={Record} />
-          <Route path="/map/:view?" Component={LifeMap} />
+          <Route path="/map/:view?" Component={MapPage} />
           <Route path="/articles" Component={Highlights} />
           <Route path="/articles/archive" Component={Archive} />
           <Route path="/articles/:id/:selection?" Component={ArticleDetail} />

@@ -136,7 +136,18 @@ export { ERA_COUNTS };
 
 // Pinch (trackpad or touch) and Ctrl/⌘ + scroll-wheel zoom on the image frame, keeping the point under the
 // pointer in place. Plain scrolling still scrolls. Returns zoomTo(z, clientX?, clientY?) for the +/- buttons.
-export function useZoomGestures(frameRef, zoom, setZoom, enabled, { min = 50, max = 400 } = {}) {
+// scroll: optional { get(frame) -> [x, y], set(frame, x, y) } in the caller's own scroll space, for content
+// whose origin moves as it zooms (the life map swaps drawings); the default is the frame's own scroll.
+// step: zoom values are rounded to this.
+const NATIVE_SCROLL = {
+  get: (f) => [f.scrollLeft, f.scrollTop],
+  set: (f, x, y) => {
+    f.scrollLeft = x;
+    f.scrollTop = y;
+  },
+};
+
+export function useZoomGestures(frameRef, zoom, setZoom, enabled, { min = 50, max = 400, scroll = NATIVE_SCROLL, step = 1 } = {}) {
   const zoomRef = React.useRef(zoom);
   zoomRef.current = zoom;
   const anchor = React.useRef(null);
@@ -144,19 +155,20 @@ export function useZoomGestures(frameRef, zoom, setZoom, enabled, { min = 50, ma
   const zoomTo = React.useCallback(
     (z, cx, cy) => {
       const old = zoomRef.current;
-      const next = Math.round(Math.min(max, Math.max(min, z)));
+      const next = Math.round(Math.min(max, Math.max(min, z)) / step) / (1 / step); // no 7.199999 for step 0.1
       if (next === old) return;
       const f = frameRef.current;
       if (f) {
         const r = f.getBoundingClientRect();
         const x = cx == null ? f.clientWidth / 2 : cx - r.left;
         const y = cy == null ? f.clientHeight / 2 : cy - r.top;
-        anchor.current = { x, y, sx: f.scrollLeft, sy: f.scrollTop, k: next / old };
+        const [sx, sy] = scroll.get(f);
+        anchor.current = { x, y, sx, sy, k: next / old };
       }
       zoomRef.current = next;
       setZoom(next);
     },
-    [frameRef, setZoom, min, max],
+    [frameRef, setZoom, min, max, scroll, step],
   );
 
   // After the image has been resized, scroll so the anchored point is back under the pointer.
@@ -165,9 +177,8 @@ export function useZoomGestures(frameRef, zoom, setZoom, enabled, { min = 50, ma
     const f = frameRef.current;
     anchor.current = null;
     if (!a || !f) return;
-    f.scrollLeft = (a.sx + a.x) * a.k - a.x;
-    f.scrollTop = (a.sy + a.y) * a.k - a.y;
-  }, [zoom, frameRef]);
+    scroll.set(f, (a.sx + a.x) * a.k - a.x, (a.sy + a.y) * a.k - a.y);
+  }, [zoom, frameRef, scroll]);
 
   React.useEffect(() => {
     const f = frameRef.current;

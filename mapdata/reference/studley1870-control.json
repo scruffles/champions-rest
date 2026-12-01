@@ -1,0 +1,90 @@
+{
+  "about": "Control points for lining up R. P. Studley & Co.'s 1870 Map of St. Louis and Environs (SHSMO Maps:196, 13800x10593) with today's coordinates. x/y are pixels in the full-size scan; lon/lat are today's positions of the same places (town plats at their old centres, the Eads Bridge (drawn under construction) at its two abutments, Monks Mound at its summit). Used only for tracing checks. The Old Courthouse star was dropped: it sits about 400 m off the building, so it marks the circles' centre rather than the courthouse itself.",
+  "iiif": "https://digital.shsmo.org/iiif/2/Maps:196",
+  "points": [
+    {
+      "note": "Eads Bridge, west abutment",
+      "lon": -90.1803,
+      "lat": 38.6293,
+      "x": 7865,
+      "y": 5921
+    },
+    {
+      "note": "Eads Bridge, east abutment",
+      "lon": -90.1748,
+      "lat": 38.6278,
+      "x": 7964,
+      "y": 5948
+    },
+    {
+      "note": "Cahokia",
+      "lon": -90.1895,
+      "lat": 38.5706,
+      "x": 7810,
+      "y": 6995
+    },
+    {
+      "note": "Brooklyn",
+      "lon": -90.168,
+      "lat": 38.6537,
+      "x": 8140,
+      "y": 5480
+    },
+    {
+      "note": "Monks Mound",
+      "lon": -90.0621,
+      "lat": 38.6603,
+      "x": 9630,
+      "y": 5290
+    },
+    {
+      "note": "Caseyville",
+      "lon": -90.0257,
+      "lat": 38.6367,
+      "x": 10170,
+      "y": 5690
+    },
+    {
+      "note": "Collinsville",
+      "lon": -89.9846,
+      "lat": 38.6703,
+      "x": 10700,
+      "y": 5110
+    },
+    {
+      "note": "Belleville square",
+      "lon": -89.984,
+      "lat": 38.5134,
+      "x": 10815,
+      "y": 8000
+    },
+    {
+      "note": "Centreville (Millstadt)",
+      "lon": -90.0918,
+      "lat": 38.4614,
+      "x": 9270,
+      "y": 8970
+    },
+    {
+      "note": "St. Ferdinand (Florissant)",
+      "lon": -90.3229,
+      "lat": 38.7925,
+      "x": 5800,
+      "y": 2970
+    },
+    {
+      "note": "Webster",
+      "lon": -90.3573,
+      "lat": 38.5926,
+      "x": 5420,
+      "y": 6600
+    },
+    {
+      "note": "Kirkwood",
+      "lon": -90.4068,
+      "lat": 38.5834,
+      "x": 4890,
+      "y": 6880
+    }
+  ]
+}

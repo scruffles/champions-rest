@@ -1,8 +1,10 @@
 // Tracing check images (never shipped):
-//   node scripts/lifemap/check-overlay.cjs 1875   our 1875 layer over the warped Wilson scan
-//   node scripts/lifemap/check-overlay.cjs today  our today layer over OSM tiles
-// Writes review/work/maps/check/downtown-<era>.png at the frame's size, with a lon/lat grid every 0.002°
-// (labelled, for reading off coordinates) and the downtown pins.
+//   node scripts/lifemap/check-overlay.cjs 1875        our downtown 1875 layer over the warped Wilson scan
+//   node scripts/lifemap/check-overlay.cjs today       our downtown today layer over OSM tiles
+//   node scripts/lifemap/check-overlay.cjs city-1875   our city 1875 layer over the warped Studley 1870 scan
+//   node scripts/lifemap/check-overlay.cjs city-today  our city today layer over OSM tiles
+// Writes review/work/maps/check/<level>-<era>.png at twice the city frame's size (the downtown frame's own
+// size), with a labelled lon/lat grid (for reading off coordinates) and the level's pins.
 const fs = require("fs");
 const path = require("path");
 const sharp = require("sharp");
@@ -91,16 +93,16 @@ function layerSvg(layer, frame, pins, grid) {
   return Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${frame.width}" height="${frame.height}" viewBox="0 0 ${frame.width} ${frame.height}">` +
       grid +
-      fill(p.water, "#06c") + fill(p.levee, "#a60") + fill(p.park, "#0a0") +
+      fill(p.water, "#06c") + fill(p.channel, "#06c") + fill(p.bar, "#ca0") + fill(p.town, "#a50") + fill(p.levee, "#a60") + fill(p.park, "#0a0") +
       stroke(p.minor, "#e00", 2) + stroke(p.major, "#e00", 3.5) + stroke(p.motorway, "#e0e", 4) + stroke(p.bridge, "#e00", 4, 'stroke-dasharray="8 4"') + stroke(p.rail, "#333", 2, 'stroke-dasharray="4 4"') +
+      stroke(p.limits, "#a0f", 4, 'stroke-dasharray="14 8"') +
       labels + pinMarks +
       "</svg>",
   );
 }
 
-function gridSvg(frame, project) {
+function gridSvg(frame, project, step = 0.002) {
   let s = "";
-  const step = 0.002;
   for (let lon = Math.ceil(frame.west / step) * step; lon <= frame.east; lon += step) {
     const [x] = project(frame, lon, frame.north);
     s += `<line x1="${x}" y1="0" x2="${x}" y2="${frame.height}" stroke="#08f" stroke-width="1" stroke-opacity="0.6"/><text x="${x + 3}" y="14" font-family="Arial" font-size="12" fill="#08f">${lon.toFixed(3)}</text>`;
@@ -139,38 +141,109 @@ async function tileMosaic(frame, z) {
   return { src, toSrc: (lon, lat) => [(mx(lon) - tx0) * 256, (my(lat) - ty0) * 256] };
 }
 
+// Studley 1870 (SHSMO Maps:196): the region fetched for checks, in full-size scan pixels, at half size.
+const STUDLEY = { file: "review/work/maps/city/studley-half.jpg", url: "https://digital.shsmo.org/iiif/2/Maps:196/4400,2400,7000,7600/3500,/0/default.jpg", x0: 4400, y0: 2400, scale: 0.5 };
+
 async function main() {
-  const era = process.argv[2] === "today" ? "today" : "1875";
+  const arg = process.argv[2] || "1875";
+  const level = arg.startsWith("city") ? "city" : "downtown";
+  const era = arg.endsWith("today") ? "today" : "1875";
   const { FRAMES, project, unproject } = await import(path.join(ROOT, "src/components/lifemap/projection.mjs"));
   const { places } = await import(path.join(ROOT, "data/places.js"));
-  const frame = FRAMES.downtown;
-  const layer = JSON.parse(fs.readFileSync(path.join(ROOT, `src/components/lifemap/geo/stl-downtown-${era}.json`), "utf8"));
+  const base = FRAMES[level];
+  // Draw the city check at 2x so the 1800-unit frame shows scan detail; layer coordinates scale with it.
+  const up = level === "city" ? 2 : 1;
+  const frame = { ...base, width: base.width * up, height: base.height * up, sx: base.sx * up };
+  const layer = JSON.parse(fs.readFileSync(path.join(ROOT, `src/components/lifemap/geo/stl-${level}-${era}.json`), "utf8"));
   let src, toSrc;
-  if (era === "1875") {
+  let errorMarks = "";
+  if (era === "1875" && level === "downtown") {
     const ref = JSON.parse(fs.readFileSync(path.join(ROOT, "mapdata/reference/wilson1875-control.json"), "utf8"));
     const fit = fitPoly2(ref.points, { lon0: -90.19, lat0: 38.63 });
-    const worst = ref.points
-      .map((p, i) => [p.note, fit.residuals[i]])
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 3)
-      .map(([n, r]) => `${n} ${r.toFixed(1)}`)
-      .join(", ");
-    console.log(`control points: ${ref.points.length}, rms ${fit.rms.toFixed(1)} scan px; worst: ${worst}`);
+    reportFit(ref, fit);
     src = await sharp(path.join(ROOT, ref.image)).removeAlpha().raw().toBuffer({ resolveWithObject: true });
     toSrc = (lon, lat) => evalPoly2(fit, lon, lat);
+  } else if (era === "1875") {
+    const { studleyWarp, makeWarp } = require("./studley-warp.cjs"); // required here: it requires this file
+    const warpS = studleyWarp();
+    errorMarks = errorSvg(warpS.ref, makeWarp, frame, project);
+    const file = path.join(ROOT, STUDLEY.file);
+    if (!fs.existsSync(file)) {
+      fs.mkdirSync(path.dirname(file), { recursive: true });
+      fs.writeFileSync(file, Buffer.from(await (await fetch(STUDLEY.url)).arrayBuffer()));
+    }
+    src = await sharp(file).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    toSrc = (lon, lat) => {
+      const [x, y] = warpS.toScan(lon, lat);
+      return [(x - STUDLEY.x0) * STUDLEY.scale, (y - STUDLEY.y0) * STUDLEY.scale];
+    };
   } else {
-    ({ src, toSrc } = await tileMosaic(frame, 16));
+    ({ src, toSrc } = await tileMosaic(frame, level === "city" ? 12 : 16));
   }
   const bg = warp(frame.width, frame.height, src, (x, y) => toSrc(...unproject(frame, x, y)));
-  const pins = places.filter((p) => p.level === "downtown").map((p) => [...project(frame, p.lon, p.lat), p.id.replace(/^stl-/, "")]);
+  if (level === "city" && era === "1875") {
+    // The bare warped scan too: the tracing tools (scripts/lifemap/trace-city.cjs) read it.
+    fs.mkdirSync(OUT, { recursive: true });
+    await sharp(bg, { raw: { width: frame.width, height: frame.height, channels: 3 } }).png().toFile(path.join(OUT, "city-base-1870.png"));
+  }
+  const levels = level === "city" ? new Set(["city", "downtown", "america"]) : new Set(["downtown"]);
+  const pins = places
+    .filter((p) => levels.has(p.level) && p.lat <= frame.north && p.lat >= frame.south && p.lon >= frame.west && p.lon <= frame.east)
+    .map((p) => [...project(frame, p.lon, p.lat), p.id.replace(/^stl-/, "")]);
+  const scaled = up === 1 ? layer : scaleLayer(layer, up);
   fs.mkdirSync(OUT, { recursive: true });
-  const file = path.join(OUT, `downtown-${era}.png`);
+  const file = path.join(OUT, `${level}-${era}.png`);
   await sharp(bg, { raw: { width: frame.width, height: frame.height, channels: 3 } })
     .modulate({ saturation: 0.4 })
-    .composite([{ input: layerSvg(layer, frame, pins, gridSvg(frame, project)) }])
+    .composite([{ input: layerSvg(scaled, frame, pins, gridSvg(frame, project, level === "city" ? 0.02 : 0.002) + errorMarks) }])
     .png()
     .toFile(file);
   console.log(path.relative(ROOT, file));
+}
+
+// Control-point check marks for the city check. The rubber-sheet warp puts every control point exactly in
+// place, so each is tested by leaving it out: a green dot where the place really is, an arrow to where the
+// warp built from the other points puts it, and a ring of that radius. That is about the error to expect
+// between control points.
+function errorSvg(ref, makeWarp, frame, project) {
+  const km = (a, b) => Math.hypot((a[0] - b[0]) * 87.0, (a[1] - b[1]) * 111.2);
+  let s = `<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d00"/></marker></defs>`;
+  const errs = [];
+  for (const p of ref.points) {
+    const w = makeWarp(ref.points.filter((q) => q !== p));
+    const shown = w.toLonLat(p.x, p.y, p.lon, p.lat);
+    const [tx, ty] = project(frame, p.lon, p.lat);
+    const [sx, sy] = project(frame, shown[0], shown[1]);
+    const r = Math.hypot(sx - tx, sy - ty);
+    const m = Math.round(km([p.lon, p.lat], shown) * 1000);
+    errs.push(`${p.note} ${m} m`);
+    s += `<circle cx="${tx}" cy="${ty}" r="${r}" fill="none" stroke="#d00" stroke-width="2" stroke-dasharray="6 4"/>`;
+    s += `<line x1="${tx}" y1="${ty}" x2="${sx}" y2="${sy}" stroke="#d00" stroke-width="3" marker-end="url(#arr)"/>`;
+    s += `<circle cx="${tx}" cy="${ty}" r="8" fill="#0a0" stroke="#fff" stroke-width="2"/>`;
+    s += `<text x="${tx + 12}" y="${ty + 28}" font-family="Arial" font-size="22" font-weight="bold" fill="#d00" stroke="#fff" stroke-width="4" paint-order="stroke">${esc(p.note)}: ${m} m</text>`;
+  }
+  console.log(`control points: ${ref.points.length}, each left out in turn: ${errs.join(", ")}`);
+  return s;
+}
+
+function reportFit(ref, fit) {
+  const worst = ref.points
+    .map((p, i) => [p.note, fit.residuals[i]])
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 3)
+    .map(([n, r]) => `${n} ${r.toFixed(1)}`)
+    .join(", ");
+  console.log(`control points: ${ref.points.length}, rms ${fit.rms.toFixed(1)} scan px; worst: ${worst}`);
+}
+
+// A built layer at `up` times its size: path numbers and label positions scaled.
+function scaleLayer(layer, up) {
+  const sc = (d) => d.replace(/-?\d+(\.\d+)?/g, (n) => String(Math.round(Number(n) * up * 10) / 10));
+  return {
+    ...layer,
+    paths: Object.fromEntries(Object.entries(layer.paths).map(([k, d]) => [k, sc(d)])),
+    labels: layer.labels.map((l) => ({ ...l, x: l.x * up, y: l.y * up })),
+  };
 }
 
 if (require.main === module) main();

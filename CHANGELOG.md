@@ -2,7 +2,21 @@
 
 ## 2026-11-30
 
+### Added
+- Map, city and river level: zoom out past downtown and the St. Louis map switches to the whole city and its stretch of the Mississippi, from Chouteau Island down to Carroll Island and from Kirkwood to Belleville; the 1870 river, islands, back channels and built-up town traced from the Studley 1870 map (`mapdata/stl-city-1870.geojson`), with the parks, cemeteries and county roads of the time, the 1876 city limits, and railroads open by 1877; "Compare with today" works there too, against today's river, interstates and main roads (OpenStreetMap)
+- Map: East St. Louis, Belleville, Venice and the river fight sites get their own pins on the city level (the America map still folds them into its St. Louis marker)
+- Map, America view: railroads open by 1877, from Jeremy Atack's historical railroad database (Vanderbilt)
+- Map places: Chouteau Island moved to where the 1870 map and today's map put it (the pin sat on Cabaret Island); Carroll Island, the Rhodes' Point fight, Bissell's Point, the Baptist Hospital and the Gravois road training camp now have locations
+- Map, city level: the Studley scan is lined up with a rubber-sheet warp (`scripts/lifemap/studley-warp.cjs`: a polynomial plus a thin-plate spline through the control points), with the Eads Bridge abutments as control points in place of the courthouse star; the traced river is carried through it, so the downtown riverfront now meets the Eads Bridge instead of sitting ~400 m off. The 1876 city limits stop at the 1870 riverbank instead of following today's waterfront. The back channels behind Chouteau and Carroll islands open into the river at both ends, the river's outlines are smoothed, and a notch where two tracing tiles met is gone
+- Map, city level: the river, islands and sand bars now come from the Mississippi River Commission's survey (St. Louis sheets 1880–81, 1:20,000, as digitized by the USGS) instead of the hand tracing of the Studley map, so the banks are accurate to tens of metres and match the downtown drawing at the switch; East St. Louis, Brooklyn, Venice and Cahokia get their built-up outlines from the same survey. The level now reaches south past Kimmswick
+- Map places: the survey's charts name Carroll Island (chart 114, opposite Jefferson Barracks) and Foster's Island (chart 113, below Kimmswick, 22 river miles down), so both fight sites are now placed from the charts; town names on the map no longer give way to pin labels
+- Map: arrow keys and Page Up/Down pan the map once it has focus, + and − zoom; the compare handle takes Home/End and Page Up/Down and reads out how much of each map shows
+- Map: fights on a place card link to their entry on the Record page, which opens and scrolls to it (`/record?fight=<id>`)
+- Map, city level, today: every named park, nature reserve and cemetery over about 0.1 km² is drawn (the Gateway Arch grounds, the riverfront and county parks), not just the historic ones, and the Gateway Arch is named, so the city keeps its landmarks when zoomed out
+- Map build: `scripts/lifemap/mrc-river.cjs` (the survey's river), `scripts/lifemap/osm-city.cjs` (today's city from OpenStreetMap), `scripts/lifemap/railroads.cjs` (the railroad database for both maps), `trace-city-1870.cjs` (the hand-traced 1870 river, smoothed), `check-overlay.cjs city-1875|city-today` and `studley-tile.mjs` for checking and tracing against the Studley scan (`mapdata/reference/studley1870-control.json`)
+
 ### Changed
+- The map page loads on first visit instead of with the rest of the site: the main bundle drops from 3.5 MB to 2.7 MB (1.25 MB to 0.93 MB gzipped); the map's styles moved with it, sharing colours and type through `src/styles/vars.less`
 - Files: everything now sits in three places: source in git, site images in `public/images/` (real files, no longer links into `~/projects/claude-ancestry`), and everything else worth keeping in a new gitignored `unpublished/` folder (see its `README.md`); `review/work/` is scratch again
 - `npm run upload-images` syncs `public/images/articles/` instead of the old staging folder
 - `scripts/import_articles.js` reads new articles from `unpublished/new-articles/`
@@ -10,6 +24,8 @@
 - `bout-seeds.json` can now fix single fight entries (`fixes`: assign, split, drop) and mark a seeded bout `questionable`
 
 ### Fixed
+- The compact navbar (and the map's full-screen header) no longer wraps or cuts off search between phone and desktop widths: the links tighten, the search box shrinks, and below 980px the bar's title gives way so all six links show
+- Unknown map views (`/map/<anything>`) go to the St. Louis map, keeping `?place=`
 - Full-page links for 9 articles (062, 088, 091, 149, 206, 213, 218, 240, 250) pointed at files that didn't exist; they now point at the page on file
 
 ## 2026-11-18
@@ -206,7 +222,8 @@
 - **Timeline:** Tom Allen's life in order (fights, saloon openings, legal troubles, death), as its own page or a section
 - **People:** a page per notable figure (Jem Mace, Joe Goss, John L. Sullivan, Mike McCoole, etc.) with a mini-bio, their relationship to Allen through linked articles, and external links
 - **Champion's Rest saloon:** a page for the Market Street saloon (legal incidents, patrons, entertainment, closure)
-- **Map:** downtown St. Louis (`/map`), the America view (`/map/america`) and full-screen mode are done. Still to do: the citywide zoom level (Sportsman's Park, the cemeteries, the river islands, traced from the Studley 1870 map); period railroads on the America view; keyboard panning on the map frame; Home/End keys and a spoken value for the swipe handle; link fights on place cards to their Record entry; the compact navbar wraps and cuts off search below about 1000px wide (shows in full-screen mode); redirect unknown `/map/<view>` URLs; lazy-load the map page so its outlines don't weigh on the first page load
+- **Map:** downtown St. Louis (`/map`), the city and river level, the America view (`/map/america`) with 1877 railroads, and full-screen mode are done. Still to do on the city level: the old county roads, parks and cemeteries are drawn with today's routes and outlines (Calvary has grown since 1875); Horseshoe Lake is today's shape (the survey doesn't reach it); the Eight-Mile House and Mount Olive House camps aren't located.
+- **Map pictures:** a picture for each place of note on its place card (photos or period views of the buildings: the saloons at 417 Washington and 619 Market, Hennessy's, the theatres and halls, the Baptist Hospital, the cemeteries), wherever one can be found; the Pictorial St. Louis plates (1875) and old photo collections (Missouri Historical Society, Library of Congress) are the places to look, with the source recorded for each
 - **Media:** photographs and drawings of Tom Allen with captions and links to their articles, or merge the missing ones into the existing media page
 
 ### Articles & Scans

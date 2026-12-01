@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { places } from "../../../data/places";
 import { fights } from "../../../data/fights";
 import StLouisMap, { START_ZOOM } from "./StLouisMap";
@@ -7,8 +7,9 @@ import AmericaMap from "./AmericaMap";
 import PlaceCard from "./PlaceCard";
 import LifeTimeline from "./LifeTimeline";
 import { LIFE_ERAS, activeInEra } from "./timeline.mjs";
-import { homePlace, viewOfPlace } from "./views.mjs";
+import { homePlace, onStLouisMap, viewOfPlace } from "./views.mjs";
 import { useFullscreen } from "./useFullscreen";
+import "../../styles/lifemap.less";
 
 const HOME_PLACE = homePlace(places);
 const BY_ID = new Map([...places, HOME_PLACE].map((p) => [p.id, p]));
@@ -19,11 +20,11 @@ const TABS = [
   ["america", "America"],
 ];
 const HEAD = {
-  stl: ["Tom Allen’s St. Louis", "Where he kept saloon, sang and fought, drawn over the city as it was in 1875."],
+  stl: ["Tom Allen’s St. Louis", "Where he kept saloon, sang and fought, drawn over the city as it was in the 1870s. Zoom out for the river islands where the fights were held."],
   america: ["Tom Allen’s America", "Every town the papers put him in, from his landing in 1867 to Mitchell’s camp in 1894."],
 };
 
-const onViewOf = (view, p) => !!p && (view === "stl" ? p.level === "downtown" : viewOfPlace(p) === "america");
+const onViewOf = (view, p) => !!p && (view === "stl" ? onStLouisMap(p) : viewOfPlace(p) === "america");
 
 export default function LifeMap() {
   const { view: viewParam } = useParams();
@@ -61,6 +62,9 @@ export default function LifeMap() {
   const isActive = React.useCallback((p) => activeInEra(p, era), [era]);
   const place = BY_ID.get(selectedId);
   const [title, deck] = HEAD[view];
+
+  // An unknown view (/map/<anything else>) goes to the St. Louis map, keeping any ?place=.
+  if (viewParam && viewParam !== "america") return <Navigate to={`/map${asked ? `?place=${encodeURIComponent(asked)}` : ""}`} replace />;
 
   return (
     <div className={`lifemap${full.active ? " is-full" : ""}`}>

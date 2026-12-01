@@ -49,6 +49,7 @@ export default function AmericaMap({ places, home, selectedId, onSelect, isActiv
             <path className="lm-us-lake" d={layer.paths.lake} />
             <path className="lm-us-river" d={layer.paths.river} />
             <path className="lm-us-state" d={layer.paths.state} />
+            {layer.paths.rail && <path className="lm-us-rail" d={layer.paths.rail} />}
             <path className="lm-us-border" d={layer.paths.border} />
             {layer.labels.map((l) => (
               <text key={l.text} className="lm-us-label" transform={`translate(${l.x} ${l.y}) rotate(${l.angle})`}>
@@ -101,7 +102,7 @@ export default function AmericaMap({ places, home, selectedId, onSelect, isActiv
           </div>
         )}
       </div>
-      <p className="lm-credit">Coastlines, rivers and borders: Natural Earth. Lines run from St. Louis: solid to his fights, dashed to other trips.</p>
+      <p className="lm-credit">Coastlines, rivers and borders: Natural Earth. Railroads open by 1877: Jeremy Atack, Historical GIS database of U.S. railroads (Vanderbilt). Red lines run from St. Louis: solid to his fights, dashed to other trips.</p>
     </div>
   );
 }

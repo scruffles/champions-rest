@@ -190,4 +190,4 @@ async function main() {
 }
 
 if (require.main === module) main();
-module.exports = { normalize, riverPolygon, ringFrom, bankLine, kindOf, quarters, joinRings, landmarkFeatures };
+module.exports = { normalize, riverPolygon, ringFrom, bankLine, kindOf, quarters, joinRings, landmarkFeatures, overpass };

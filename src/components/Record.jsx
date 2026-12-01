@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { fights } from "../../data/fights";
 import { formatDate } from "../lib/articles";
 
@@ -61,8 +61,19 @@ const FILTERS = [
 ];
 
 export default function Record() {
+  // ?fight=<id> (from the map's place cards) opens that bout and scrolls to it.
+  const [params] = useSearchParams();
+  const asked = ROWS.find((f) => f.id === params.get("fight"));
   const [filter, setFilter] = React.useState("all");
-  const [open, setOpen] = React.useState(null);
+  const [open, setOpen] = React.useState(asked ? asked.i : null);
+  React.useLayoutEffect(() => {
+    if (!asked) return;
+    const el = document.getElementById(`fight-${asked.id}`);
+    // after the router's scroll-to-top on arrival
+    const raf = requestAnimationFrame(() => el?.scrollIntoView({ block: "center" }));
+    el?.querySelector("button")?.focus({ preventScroll: true });
+    return () => cancelAnimationFrame(raf);
+  }, [asked]);
 
   const keep = (f) => (filter === "all" ? true : filter === "fights" ? happened(f) : filter === "questionable" ? f.questionable : !happened(f));
   const list = ROWS.filter(keep);
@@ -144,7 +155,7 @@ export default function Record() {
               const flags = [f.questionable && "Questionable sources", f.plannedOnly && "Planned only", disputesOf(f).length > 0 && "Result disputed"].filter(Boolean);
               const stamp = STAMP[kind] || (f.result === "?" ? (f.plannedOnly ? "Planned" : "Unknown") : f.result);
               return (
-                <div key={f.i} className={`record-entry ${isOpen ? "open" : ""} ${f.questionable || f.plannedOnly ? "dim" : ""}`}>
+                <div key={f.i} id={`fight-${f.id}`} className={`record-entry ${isOpen ? "open" : ""} ${f.questionable || f.plannedOnly ? "dim" : ""}`}>
                   <button type="button" className="record-row" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : f.i)}>
                     <em>{formatDate(f.date, "short")}</em>
                     <span>

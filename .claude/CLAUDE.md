@@ -69,6 +69,15 @@ Facts, quotes and fights from every article, each with an excerpt checked agains
 
 For a new article: `prep` and extract it, then re-run steps 2–5 (add its claims to a fact with `manual-facts.json` or a join rather than re-grouping everything).
 
+## Map
+
+The map page (`/map`, `/map/america`, `src/components/lifemap/`) draws only our own SVG. Source geometry is in `mapdata/`, and `npm run build-map` turns it into `src/components/lifemap/geo/*.json`. Places come from `review/places/places.json` via `node scripts/lifemap/places.cjs` (draft) / `--write` (`data/places.js`).
+
+- Downtown: `scripts/lifemap/osm.cjs` (today, OpenStreetMap) and `mapdata/stl-1875-edits.json` (today turned into 1875, checked against the Wilson 1875 map).
+- City and river level: `osm-city.cjs` (today), `mrc-river.cjs` (the river, islands, sand bars and Illinois towns from the Mississippi River Commission survey of 1880–81, as digitized by the USGS), `trace-city-1870.cjs` (St. Louis's built-up outline and names traced from the Studley 1870 map), `railroads.cjs` (railroads open by 1877, also for America). The Studley scan is lined up by `studley-warp.cjs` from `mapdata/reference/studley1870-control.json`.
+- Checks: `node scripts/lifemap/check-overlay.cjs 1875|today|city-1875|city-today` draws our layers over the period scan or OSM tiles in `review/work/maps/check/`; the city check marks each control point's error. `studley-tile.mjs` makes gridded tiles for reading coordinates off the scan.
+- The fetch scripts cache raw downloads in `review/work/maps/` (Overpass is often busy; just re-run).
+
 ## Clippings
 
 Clippings are cut from the full page with the `crop-clipping` skill (`.claude/skills/crop-clipping/`): `SKILL.md` for the agent cutting, `REVIEW.md` for the reviewer, `BATCH.md` for batches. Tools: `scripts/cut-clipping.cjs` (snaps to column rules, follows tilt, stacks columns) and `scripts/clip-tools.cjs` (`todo`, `locate`, `view`, `page`, `tiles`, `pages`). Re-cut clippings are installed as `public/images/articles/image-<id>c.jpg` with `localCopyEdited` pointing at them; `npm run upload-images` syncs them to S3. The re-cut of all cut-off clippings finished on 2026-11-15 (only 769, a torn scan, is left).
