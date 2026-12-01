@@ -333,21 +333,21 @@ export const places = [
  },
  {
   "id": "stl-grave",
-  "name": "Grave: Calvary or Bellefontaine Cemetery",
+  "name": "Grave, Bellefontaine Cemetery",
   "kind": "burial",
   "city": "St. Louis",
-  "address": null,
+  "address": "Bellefontaine Cemetery, 4947 West Florissant Avenue",
   "today": null,
   "from": "1903-04-08",
   "to": null,
-  "lat": 38.6955,
-  "lon": -90.2335,
+  "lat": 38.691,
+  "lon": -90.2305,
   "precision": "area",
   "facts": [
    "754"
   ],
   "fights": [],
-  "notes": "CONFLICT: article 208 (1903-04-11) says 'his lot in Calvary Cemetery'; article 209 (1903-04-12) says 'out in Bellefontaine Cemetery'. The two cemeteries are next to each other in north St. Louis. The point sits between them until the lot is confirmed (Find a Grave or cemetery records).",
+  "notes": "Find a Grave lists him at Bellefontaine Cemetery, with a photo of his headstone: 'Tom Allen, 1840–1903, born Birmingham, England. First International Bare-Knuckle Heavy-Weight Boxing Champion of the World.' Article 209 (April 12, 1903) also says Bellefontaine; article 208, a day earlier, says Calvary, the cemetery next door. The pin marks the cemetery, not the plot.",
   "level": "city"
  },
  {

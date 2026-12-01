@@ -16,6 +16,7 @@
 - Map build: `scripts/lifemap/mrc-river.cjs` (the survey's river), `scripts/lifemap/osm-city.cjs` (today's city from OpenStreetMap), `scripts/lifemap/railroads.cjs` (the railroad database for both maps), `trace-city-1870.cjs` (the hand-traced 1870 river, smoothed), `check-overlay.cjs city-1875|city-today` and `studley-tile.mjs` for checking and tracing against the Studley scan (`mapdata/reference/studley1870-control.json`)
 
 ### Changed
+- Map: his grave is now placed in Bellefontaine Cemetery instead of between Bellefontaine and Calvary: Find a Grave has his headstone there, agreeing with article 209 (article 208 says Calvary)
 - The map page loads on first visit instead of with the rest of the site: the main bundle drops from 3.5 MB to 2.7 MB (1.25 MB to 0.93 MB gzipped); the map's styles moved with it, sharing colours and type through `src/styles/vars.less`
 - Files: everything now sits in three places: source in git, site images in `public/images/` (real files, no longer links into `~/projects/claude-ancestry`), and everything else worth keeping in a new gitignored `unpublished/` folder (see its `README.md`); `review/work/` is scratch again
 - `npm run upload-images` syncs `public/images/articles/` instead of the old staging folder
@@ -223,7 +224,9 @@
 - **People:** a page per notable figure (Jem Mace, Joe Goss, John L. Sullivan, Mike McCoole, etc.) with a mini-bio, their relationship to Allen through linked articles, and external links
 - **Champion's Rest saloon:** a page for the Market Street saloon (legal incidents, patrons, entertainment, closure)
 - **Map:** downtown St. Louis (`/map`), the city and river level, the America view (`/map/america`) with 1877 railroads, and full-screen mode are done. Still to do on the city level: the old county roads, parks and cemeteries are drawn with today's routes and outlines (Calvary has grown since 1875); Horseshoe Lake is today's shape (the survey doesn't reach it); the Eight-Mile House and Mount Olive House camps aren't located.
-- **Map pictures:** a picture for each place of note on its place card (photos or period views of the buildings: the saloons at 417 Washington and 619 Market, Hennessy's, the theatres and halls, the Baptist Hospital, the cemeteries), wherever one can be found; the Pictorial St. Louis plates (1875) and old photo collections (Missouri Historical Society, Library of Congress) are the places to look, with the source recorded for each
+- **Map pictures:** optional pictures on place cards, captioned as the block or corner unless the building is certain. Candidates are in `unpublished/media/place-photos/` (`sources.json` has links, dates, rights and cautions): good ones for 417 Washington, Fourth and Washington, Hennessy's and the Daly fight; check each one's rights and credit before publishing. The headstone photo on Find a Grave needs its photographer's permission (or take our own). Still looking for 619 Market (try the Missouri Historical Society catalogue in a browser), Mozart Hall, the Fifth Street saloon and the Baptist Hospital
+- **Masonic Hall:** check whether the hall where he umpired in January 1883 is the one photographed at Seventh and Market in 1880, and add it to the map if so
+- **Biography, headstone:** it says a benefit paid for his headstone, with no source; article 208 only says the benefit was planned. Find out who put up the present stone and when
 - **Media:** photographs and drawings of Tom Allen with captions and links to their articles, or merge the missing ones into the existing media page
 
 ### Articles & Scans

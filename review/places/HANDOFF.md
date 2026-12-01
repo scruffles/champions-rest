@@ -60,7 +60,7 @@ Copies of the mockup files were also in the old session's scratchpad, which gets
 
 - St. Louis already used 100 numbers per block in the 1870s, so there was **no renumbering**. Fifth Street is now Broadway.
 - Places notes:
-  - Burial: Calvary (article 208) vs. Bellefontaine (article 209), unresolved.
+  - Burial: Bellefontaine (Find a Grave headstone photo and article 209); article 208 says Calvary.
   - "Fitch street" in fact 098 / article 278 is probably OCR for Fifth.
   - Fight 004: Foster's Island vs. Chouteau Island (fact 149).
 - *Pictorial St. Louis* (Compton & Dry, 1875): the LOC image number is plate + 4.
