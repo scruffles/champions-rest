@@ -33,6 +33,7 @@ const RECIPES = {
   "281-mace-fight": { crop: [0, 0, 1424, 1025] },
   "255-fighting-pose": { crop: [16, 40, 1005, 1425] },
   "117-quite-at-home": { crop: [35, 130, 880, 1030] },
+  "josports-allen-full-length": { crop: [6, 6, 465, 594] }, // the dealer's listing photo, from unpublished/media/pictures/josports/
 };
 
 async function grey(file) {

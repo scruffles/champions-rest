@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-14
+
+### Added
+- Pictures page: two photographs offered by the dealer JO Sports, as thumbnails that link to their listings: a full-length studio photograph the dealer dates to the 1870s, and Charley Mitchell's 1894 training camp on the beach, where the dealer puts Allen fifth from the left. Both identifications are the dealer's
+
+### Changed
+- Local builds no longer copy `public/images` (about 9 GB) into `dist`; the images reach the site only through `npm run upload-images`, as before
+
 ## 2026-12-01
 
 ### Added
@@ -261,7 +269,7 @@ Where new pages go (group names are suggestions, not final):
 - **Map pictures:** optional pictures on place cards, captioned as the block or corner unless the building is certain. Candidates are in `unpublished/media/place-photos/` (`sources.json` has links, dates, rights and cautions): good ones for 417 Washington, Fourth and Washington, Hennessy's and the Daly fight; check each one's rights and credit before publishing. The headstone photo on Find a Grave needs its photographer's permission (or take our own). Still looking for 619 Market (try the Missouri Historical Society catalogue in a browser), Mozart Hall, the Fifth Street saloon and the Baptist Hospital
 - **Masonic Hall:** check whether the hall where he umpired in January 1883 is the one photographed at Seventh and Market in 1880, and add it to the map if so
 - **Biography, headstone:** it says a benefit paid for his headstone, with no source; article 208 only says the benefit was planned. Find out who put up the present stone and when
-- **Pictures page:** the pictures printed in 1934 (247) and 1941 (255, including a featured one) were kept on the page, but their rights still need checking; decide whether the Biography should use these larger copies
+- **Pictures page:** the pictures printed in 1934 (247) and 1941 (255, including a featured one) were kept on the page, but their rights still need checking. The two JO Sports photos are the dealer's own listing pictures: ask JO Sports for permission, or take them down if they object. Watch eBay and other cheaper sellers for copies of either photo (listings and PDFs of their pages are in `unpublished/media/pictures/josports/`); decide whether the Biography should use these larger copies
 
 ### Articles & Scans
 - **Go through `unpublished/`** (its `README.md` lists what is where) and decide for each item: put it on the site, keep it archived, or delete it. Known items:
@@ -273,11 +281,11 @@ Where new pages go (group names are suggestions, not final):
 - Add newly found articles (review them, then extract and index their facts as described in `.claude/CLAUDE.md`). New pages go in `unpublished/new-articles/` for `scripts/import_articles.js`
 - 25 articles link to a full page that isn't on file anywhere (not on this Mac, the NAS copy or S3): 023, 026, 031, 064, 083, 089, 101, 108, 110, 116, 120, 121, 122, 126, 139, 144, 166, 193, 207, 222, 231, 244, 245, 248, 254. Download them from newspapers.com or clear the link; another 15 never had one
 - **British Newspaper Archive** (https://www.britishnewspaperarchive.com/): get a subscription some day and look for more articles, most of all on his years in England before July 1867 and his later fights there (such as Jim Stewart, March 1879). It has the *Illustrated Sporting News* (1862–70). Try *Bell's Life*, *Sporting Life* and the Birmingham papers if it has them, and watch for other Allens, such as the race walker James (Jem) Allen. Check its terms before putting any scans on the site
-- **Photograph behind the January 1865 engraving (267):** find the original, and a copy to buy if there is one. Not found yet: the British Newspaper Archive didn't have the picture (checked 2026-12-01). With a subscription, look for anything naming the photographer, and for ads by George Newbold or Ashford Brothers that list boxers (possible publishers, not confirmed). Still to check: newspapers.com, the National Portrait Gallery's Newbold portraits, eBay, and dealers and auction houses. Leads and links, including a $2,000 photo the dealer says is Allen (not this one, not verified), are in `unpublished/media/photo-hunt-1865/notes.md`
+- **Photograph behind the January 1865 engraving (267):** find the original, and a copy to buy if there is one. Not found yet: neither the British Newspaper Archive nor newspapers.com had the picture (both checked 2026-12-01). With a British Newspaper Archive subscription, look for anything naming the photographer, and for ads by George Newbold or Ashford Brothers that list boxers (possible publishers, not confirmed). Still to check: the National Portrait Gallery's Newbold portraits, eBay, and dealers and auction houses. Leads and links, including a $2,000 photo the dealer says is Allen (not this one, not verified), are in `unpublished/media/photo-hunt-1865/notes.md`
 - Download better scans for the pages in `review/MISSING-PAGES.md` where it would help, most of all 974 ("Tom Allen Badly Beaten"), 931 and 769
 - **Pictures, left to check:** full pages from before 1884 (504 articles; only their clippings were checked); the 1884-and-later articles with no full page; sources for the site's `image-255b.jpg` (a fight drawing) and `tom-allen2.jpg`; a better scan of the *Famous Fights in the Prize Ring* engraving and the 1864 *Illustrated Sporting News* portrait; the St. Louis Star of 4 February 1912 (Part II of the Allen-Mace story, promised with pictures by George Grinham); the full-length 1869 photo by Louis Umber (article 330). Articles 1000 and 1004: re-cut the clippings to include his photo
 - **619 Market:** the 1901 photo in article 996 shows the Champion's Rest sign on Market Street, and article 203 (1903) shows its front; use them on the map's place card
-- **Picture archive:** 45 pictures are in `unpublished/media/pictures/` (originals, cleaned copies, catalog; look through `review.html`) and 29 are on the Pictures page. Left out: opponents, other people, extra copies, and the fight drawing with no known source. Still to do: add rights for each, and bring in period maps and other scans
+- **Picture archive:** 47 pictures are in `unpublished/media/pictures/` (originals, cleaned copies, catalog; look through `review.html`) and 31 are on the Pictures page (the two JO Sports photos aren't in `catalog.json`). Left out: opponents, other people, extra copies, and the fight drawing with no known source. Still to do: add rights for each, and bring in period maps and other scans
 
 ### Site & Infrastructure
 - Test the redesign in Safari and on iPhone (only desktop Chrome has been checked), including the new pinch zoom in the article viewer

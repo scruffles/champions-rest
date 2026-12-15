@@ -46,7 +46,9 @@ function Thumbnail({ m }) {
       <small>{printedIn(m)}</small>
     </>
   );
-  return <li>{m.article ? <Link to={`/articles/${m.article}`}>{body}</Link> : <div>{body}</div>}</li>;
+  if (m.article) return <li><Link to={`/articles/${m.article}`}>{body}</Link></li>;
+  if (m.url) return <li><a href={m.url} target="_blank" rel="noopener noreferrer">{body}</a></li>;
+  return <li><div>{body}</div></li>;
 }
 
 export default function Media() {
